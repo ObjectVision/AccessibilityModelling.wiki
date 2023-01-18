@@ -1,8 +1,8 @@
 ![](https://github.com/ObjectVision/GeoDMS/wiki/images/logo_ov.png)
 
-[[Accessibility]]
+[[Home]]
 
-- [[Attraction potential|Accessibility#attraction potential]] 
+- [[Attraction potential|Home#attraction potential]] 
 - [[Travel potential]]
 - [[Travel impedance]]
 - [[Centrality by random walker distributions (markov modelling)]]
