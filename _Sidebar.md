@@ -1,6 +1,9 @@
 ![](https://github.com/ObjectVision/GeoDMS/wiki/images/logo_ov.png)
 
-[[Home]]
+[[Accessibility]]
 
-- [[Software|Software]]
-  * [Releases](https://github.com/ObjectVision/GeoDMS/releases "wikilink")
+- [[Attraction potential]]
+- [[Travel potential]]
+- [[Travel impedance]]
+- [[Centrality by random walker distributions (markov modelling)]]
+- [[External links]]
