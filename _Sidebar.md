@@ -2,8 +2,3 @@
 
 [[Home]]
 
-- [[Attraction potential|Home#attraction potential]] 
-- [[Travel potential]]
-- [[Travel impedance]]
-- [[Centrality by random walker distributions (markov modelling)]]
-- [[External links]]
