@@ -2,7 +2,7 @@
 
 [[Accessibility]]
 
-- [[Attraction potential|Accessibility#attraction-potential]] 
+- [[Attraction potential|Accessibility#attraction potential]] 
 - [[Travel potential]]
 - [[Travel impedance]]
 - [[Centrality by random walker distributions (markov modelling)]]
