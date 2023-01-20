@@ -1,6 +1,6 @@
-[Accessibility](http://en.wikipedia.org/wiki/Accessibility#Transportation) is a key factor for [[Land Use Change | Land Use Modelling]] and the attractiveness of locations. A highly accessible location is well connected to other locations that are relevant for a specified purpose or set of purposes.
+[Accessibility](http://en.wikipedia.org/wiki/Accessibility#Transportation) is a key factor in the attractiveness of locations for [Land Use Allocation](https://github.com/ObjectVision/LandUseModelling/wiki/Allocation). A highly accessible location is well connected to other locations that are relevant for a specified purpose or set of purposes.
 
-Accessibility of an origin location can be defined as an aggregation of Attraction Potentials of destinations. Aggregation can be done by summation (1-norm if all attractions add up), or taking the maximum (+inf norm if only the best accessibility counts) or something in-betweeen (like 2-norm). See also [Minkowski distance](http://en.wikipedia.org/wiki/Minkowski_distance) and [p-norms](http://en.wikipedia.org/wiki/Lp_space#The_p-norm_in_finite_dimensions).
+Accessibility of a location can be defined as an aggregation of Attraction Potentials of destinations. Aggregation can be done by summation (1-norm if all attractions add up), or taking the maximum (+INF norm if only the best accessibility counts) or something in-between. See also [Minkowski distance](http://en.wikipedia.org/wiki/Minkowski_distance) and [p-norms](http://en.wikipedia.org/wiki/Lp_space#The_p-norm_in_finite_dimensions).
 
 # attraction potential
 
