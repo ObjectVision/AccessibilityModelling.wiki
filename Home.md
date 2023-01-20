@@ -1,4 +1,4 @@
-[<file:Accessibility> w400.png](file:Accessibility_w400.png "wikilink")
+[images/Accessibility_w400.png]
 
 [[Accessibility]] is an important driving factor in [Land Use Modelling](https://github.com/ObjectVision/LandUseModelling/wiki). But modelling accessibility is also relevant in many other applications.
 
@@ -13,8 +13,5 @@ Much attention has been given to make network calculations fast and efficient, t
 ## applications
 
 -   [[Accessibility]] measures are calculated and used as driving factors for Land Use Modelling
-
-<!-- -->
-
 -   [Origin destination matrix (trip table)](Origin_Destination_matrix_(trip_table) "wikilink") for many applications
 -   In our projects in the [social domain](Social_Domain "wikilink"), distances from houses to services are calculated. These distances are important suitability factors for housing for persons with mobility issues.
