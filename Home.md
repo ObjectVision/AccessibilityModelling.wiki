@@ -1,4 +1,4 @@
-[images/Accessibility_w400.png]
+[[images/Accessibility_w400.png]]
 
 [[Accessibility]] is an important driving factor in [Land Use Modelling](https://github.com/ObjectVision/LandUseModelling/wiki). But modelling accessibility is also relevant in many other applications.
 
