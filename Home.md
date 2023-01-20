@@ -4,9 +4,9 @@
 
 ## network
 
-Accessibility is usually analysed using [graphs](wikipedia:Graph_theory "wikilink").
+Accessibility is usually analysed using [graphs](https://en.wikipedia.org/wiki/Graph_theory).
 
-The [GeoDMS](GeoDMS "wikilink") contains [network functions](network_functions "wikilink") to build a network topology, that can be used in e.g. a [dijkstra function](Dijkstra_general "wikilink") to calculate the shortest path or impedances in an [origin/destination matrix (trip table).](wikibooks:Fundamentals_of_Transportation/Destination_Choice "wikilink")
+The GeoDMS contains [network functions](network_functions "wikilink") to build a network topology, that can be used in e.g. a [dijkstra function](Dijkstra_general "wikilink") to calculate the shortest path or impedances in an [origin/destination matrix (trip table).](wikibooks:Fundamentals_of_Transportation/Destination_Choice "wikilink")
 
 Much attention has been given to make network calculations fast and efficient, this allows users to calculate [impedances](Impedance "wikilink") in large networks in limited time.
 
