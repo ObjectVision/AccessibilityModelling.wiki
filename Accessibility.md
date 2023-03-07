@@ -51,7 +51,7 @@ Depending on the required accessibility measure (e.g. based on distance, time, t
 
 # Centrality by random walker distributions (markov modelling)
 
-When an outgoing link of node ***i*** to node ***j*** has a probability ***P***<sub>***ij***</sub> of being chosen by a random walker at node ***i*** with $\sum\limits\_{j} {P\_{ij}} = 1$ for each ***i***, a random walker starting at node ***i*** with probability state vector ***π***<sub>0</sub> with
+When an outgoing link of node ***i*** to node ***j*** has a probability ***P***<sub>***ij***</sub> of being chosen by a random walker at node ***i*** with $\sum\limits\_{j} {***P\_{ij}***} = 1$ for each ***i***, a random walker starting at node ***i*** with probability state vector ***π***<sub>0</sub> with
 ***π***<sub>***i***0</sub> indicating the probability of the walker being in node ***i*** at stage 0, will in stage ***t*** (i.e. after ***t*** steps) be in node ***j*** with probability (***P***<sup>***t***</sup>⋅***π***<sub>0</sub>)<sub>***j***</sub>, which converges to a stationary markov distribution which is independent of the starting state for a fully connected network. This stationary distribution can be considered as a measure of centrality for a connected set of nodes.
 
 See also: [Markov chains on wikipedia](https://en.wikipedia.org/wiki/Markov_chain) or [here](https://medium.com/analytics-vidhya/google-page-rank-and-markov-chains-d65717b98f9c)
