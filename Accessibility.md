@@ -68,7 +68,8 @@ By applying the last line iteratively, we can calculate ***p***<sub>***it***</su
 
 <pre>
 ...
-unit&lt;uint32&gt; t: nrofrows = 100 {
+unit&lt;uint32&gt; t: nrofrows = 100 
+{
    attribute<string> name := 't' + string(id(t)); 
 }
 container iteration := for_each_nedv(t/name, 
