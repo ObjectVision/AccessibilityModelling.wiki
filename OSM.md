@@ -12,7 +12,7 @@ Naast wegsegmenten onderscheidt OSM ook spoorwegen, natuur en gebouwen.
 
 ## beschikbaarheid
 
-- OSM kan on line geraadpleegd worden via [www.openstreetmap.org](https://www.openstreetmap.org) of [www.openstreetmap.nl](https://www.openstreetmap.nl)
+- OSM kan on line geraadpleegd worden via [www.openstreetmap.org](https://www.openstreetmap.org) of [www.openstreetmap.nl](https://www.openstreetmap.nl).
 - De gegevens kunnen gedownload worden in verschillende formaten via verschillende sites, waaronder [download.geofabrik.de](https://download.geofabrik.de)
 
 ## toepassingen
