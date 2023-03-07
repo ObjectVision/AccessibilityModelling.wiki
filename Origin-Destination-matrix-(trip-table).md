@@ -1,4 +1,4 @@
-An [origin/destination matrix (trip table)](https://en.wikibooks.org/wiki/Fundamentals_of_Transportation/Destination_Choice) relates origins to destinations. The relation is the travel [impedance](https://github.com/ObjectVision/GeoDMS/wiki/Impedance), based on [dijkstra](https://www.geodms.nl/Dijkstra_general) calculations.
+An [origin destination matrix (trip table)](https://en.wikibooks.org/wiki/Fundamentals_of_Transportation/Destination_Choice) relates origins to destinations. The relation is the travel [impedance](https://github.com/ObjectVision/GeoDMS/wiki/Impedance), based on [dijkstra](https://www.geodms.nl/Dijkstra_general) calculations.
 
 ## matrix versus table
 
