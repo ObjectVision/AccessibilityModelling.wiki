@@ -25,8 +25,8 @@ Examples of used distance decay functions are:
 -   Power-b: ***d*** → ***d***<sup>−*b*</sup>
 -   cut-off: ***d*** → ***if*** ***d*** \< ***d***<sub>***max***</sub> ***then*** 1 ***else*** 0
 -   Log-logistic \[d in minutes travel time\]:
-    *d* → 1/(1+*e*<sup>*a* + *b*ln *d*</sup>) = 1/(1+*e*<sup>*a*</sup>*d*<sup>*b*</sup>) = *e*<sup>−*a*</sup>*d*<sup>−*b*</sup>/(*e*<sup>−*a*</sup>*d*<sup>−*b*</sup>+*e*<sup>0</sup>*d*<sup>0</sup>)
-    -   with *a* =  − 6.899 and *b* = 2.326 for potential to jobs and employees, see [Geurs & van Eck, 2001](http://www.pbl.nl/en/publications/2001/Accessibility_measures__review_and_applications)
+    ***d*** → 1/(1+***e***<sup>***a*** + ***b*** ln ***d***</sup>) = 1/(1+***e***<sup>***a***</sup>***d***<sup>***b***</sup>) = ***e***<sup>−***a***</sup>***d***<sup>−***b***</sup>/(***e***<sup>−***a***</sup>***d***<sup>−***b***</sup>+***e***<sup>0</sup>***d***<sup>0</sup>)
+    -   with ***a*** =  − 6.899 and ***b*** = 2.326 for potential to jobs and employees, see [Geurs & van Eck, 2001](http://www.pbl.nl/en/publications/2001/Accessibility_measures__review_and_applications)
 
 # travel impedance
 
