@@ -68,7 +68,7 @@ By applying the last line iteratively, we can calculate ***p***<sub>***it***</su
 ...
 unit&lt;uint32&gt; t: nrofrows = 100 
 {
-   attribute<string> name := 't' + string(id(t)); 
+   attribute&lt;string&gt; name := 't' + string(id(t)); 
 }
 container iteration := for_each_nedv(t/name, 
      sum(' + MakeDefined (t/name[ID(iter)-1], 'node_probability_0') + '[link_F1] * link_probability, link_F2)'
