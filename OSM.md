@@ -26,4 +26,4 @@ In combinatie met de lengte van de wegsegmenten worden reisafstanden en reistijd
 ## voorbeelden
 
 1.  Met behulp van OSM en de [BAG](https://github.com/ObjectVision/BAG-Tools/wiki/BAG) is een [[PC4 travel time matrix for Nederland van Boven]], die o.a. gebruikt is voor het VPRO programma Nederland van Boven.
-2.  Met behulp van OSM en de BAG zijn de afstanden berekend over de weg van ieder pand uit de BAG naar de dichtstbijzijnde basisschool. De resultaten zijn beschikbaar gesteld aan [EduGIS](http://kaart.edugis.nl/nederland.html?x=569146.5881414&y=6817038.3811563&z=13&layers=Gebouwen%0A%09:Afstanden:afstand%20tot%20basisschool%20over%20de%20weg;Achtergrondlagen%0A%09:Google:Google%20Luchtfoto%27s)
+2.  Met behulp van OSM en de BAG zijn de afstanden berekend over de weg van ieder pand uit de BAG naar de dichtstbijzijnde basisschool. De resultaten zijn beschikbaar gesteld aan [EduGIS](http://kaart.edugis.nl/nederland.html?x=569146.5881414&y=6817038.3811563&z=13&layers=Gebouwen%0A%09:Afstanden:afstand%20tot%20basisschool%20over%20de%20weg;Achtergrondlagen%0A%09:Google:Google%20Luchtfoto%27s).
