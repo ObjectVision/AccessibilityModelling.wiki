@@ -56,6 +56,8 @@ When an outgoing link of node ***i*** to node ***j*** has a probability ***P***<
 
 See also: [Markov chains on wikipedia](https://en.wikipedia.org/wiki/Markov_chain) or [here](https://medium.com/analytics-vidhya/google-page-rank-and-markov-chains-d65717b98f9c)
 
+If a network has *n* nodes with an average of *k* outgoing links, and having distribution *π*<sub>*i**t*</sub>, calculating $\pi\_{j,t+1} := \sum\limits\_{i} {P\_{ij} \cdot \pi\_{it}}$ can be done easily with a simple array lookup(index), multiplication and partitioned summation in *O*(*n**k*) time.
+
 If a network has \\(n\\) nodes with an average of \\(k\\) outgoing
 links, and having distribution \\(\\pi_{it}\\), calculating
 \\(\\pi_{j,t+1} := \\sum\\limits_{i} {P_{ij} \\cdot \\pi_{it}}\\)
