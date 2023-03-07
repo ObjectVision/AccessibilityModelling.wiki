@@ -34,30 +34,24 @@ The Travel Impedance of an origin-destination relation is the cost, time or dist
 
 Travel Impedance can be calculated with the GeoDMS:
 
--   as the crow flies (Eucledian distance)
--   over a road network, using [graph theory](http://en.wikipedia.org/wiki/Graph_theory), for different road users like
-    -   cars
-    -   bicycles
-    -   pedestrians
-    -   public transport
--   through the air
--   over water
+- as the crow flies (Eucledian distance)
+- over a road network, using [graph theory](http://en.wikipedia.org/wiki/Graph_theory), for different road users like
+   - cars
+   - bicycles
+   - pedestrians
+   - public transport
+- through the air
+- over water
 
-Depending on the required accessibility measure (e.g. based on distance, time, travel costs), different GeoDMS accessibility and travel impedance functions can be applied.
-The time of day/year can also be relevant for travel impedance and accessibility, examples:
+Depending on the required accessibility measure (e.g. based on distance, time, travel costs), different GeoDMS accessibility and travel impedance functions can be applied. The time of day/year can also be relevant for travel impedance and accessibility, examples:
 
--   [How congestion in the Netherlands influences travel times during the day](http://www.youtube.com/watch?v=hq00p9yeJfg)
--   [The effect of historical railroad construction on traveltimes in the Netherlands](http://www.youtube.com/watch?v=fVo5UtBOntw)
--   [Surinam's New Infrastructure](http://www.objectvision.nl/projects/suriname-new-infrastructure).
+- [How congestion in the Netherlands influences travel times during the day](http://www.youtube.com/watch?v=hq00p9yeJfg)
+- [The effect of historical railroad construction on traveltimes in the Netherlands](http://www.youtube.com/watch?v=fVo5UtBOntw)
+- [Surinam's New Infrastructure](http://www.objectvision.nl/projects/suriname-new-infrastructure).
 
 # Centrality by random walker distributions (markov modelling)
 
-When an outgoing link of node \\(i\\) to node \\(j\\) has a probability
-\\(P_{ij}\\) of being chosen by a random walker at node \\(i\\) with
-\\(\\sum\\limits_{j} {P_{ij}} = 1\\) for each \\(i\\), a random walker
-starting at node \\(i\\) with probability state vector \\(\\pi_{0}\\)
-with \\(\\pi_{i0}\\) indicating the probability of the walker being in
-node \\(i\\) at stage 0, will in stage \\(t\\) (i.e. after \\(t\\)
+When an outgoing link of node ***i*** to node ***j*** has a probability \\(***P_{ij}**\\) of being chosen by a random walker at node ***i*** with \\(\\sum\\limits_{***j***} {***P_{ij}***} = 1\\) for each ***i***, a random walker starting at node ***i*** with probability state vector \\(\\pi_{0}\\) with \\(\\pi_{i0}\\) indicating the probability of the walker being in node \\(i\\) at stage 0, will in stage \\(t\\) (i.e. after \\(t\\)
 steps) be in node \\(j\\) with probability \\(\\left(P^t \\cdot
 \\pi_{0}\\right)_j\\), which converges to a stationary markov
 distribution which is independent of the starting state for a fully
