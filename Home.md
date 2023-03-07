@@ -4,7 +4,7 @@
 
 ## impedance
 
-In Accessibility analyses, [impedances](https://github.com/ObjectVision/GeoDMS/wiki/Impedance) are calculated between origin and destination locations. An impedance can e.g. be the distance, the travel time, the travel costs.   
+In accessibility analyses, [impedances](https://github.com/ObjectVision/GeoDMS/wiki/Impedance) are calculated between origin and destination locations. An impedance can e.g. be the distance, the travel time, the travel costs.   
 
 An important distinction need to be made between:
 - impedances in a [Euclidean space ](https://en.wikipedia.org/wiki/Euclidean_space) (as the crow flies)
