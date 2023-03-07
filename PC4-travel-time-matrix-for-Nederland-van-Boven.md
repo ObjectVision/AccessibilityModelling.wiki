@@ -1,13 +1,12 @@
 Initieel hebben we voor het [VPRO multimedia project: Nederland van Boven](https://www.vpro.nl/programmas/nederland-van-boven.html#/mobility/0:63/0:255:0/0:255:0/@8/52.198/6.168?mode=auto&zip=1082), een PC4 [[herkomst-bestemmingsmatrix|Origin Destination matrix (trip table)]] berekend voor wegverkeer.
 
-PC4 staat voor postcode 4, de eerste 4 cijfers van een postcode, waarvan er in Nederland ruim 4.000 unieke van zijn. De PC4 [herkomst-bestemmingsmatrix](Origin_Destination_matrix_(trip_table) "wikilink") bevatten reistijden over de weg in minuten van ieder PC4 gebied naar ieder PC4 gebied (ruim16 miljoen reistijden). De matrix is gebruikt in de website van het VPRO project Nederland van Boven (2011) en in een [deze analyse op
-nu.nl](https://www.nu.nl/binnenland/2684618/bereikbaarheid-in-nederland.html?redirect=1).
+PC4 staat voor postcode 4, de eerste 4 cijfers van een postcode, waarvan er in Nederland ruim 4.000 unieke van zijn. De PC4 herkomst-bestemmingsmatrix  bevatten reistijden over de weg in minuten van ieder PC4 gebied naar ieder PC4 gebied (ruim16 miljoen reistijden). De matrix is gebruikt in de website van het VPRO project Nederland van Boven (2011) en in een [deze analyse op nu.nl](https://www.nu.nl/binnenland/2684618/bereikbaarheid-in-nederland.html?redirect=1).
 
 Zie de sectie download voor de beschikbaarstelling.
 
 ## brondata
 
-Twee belangrijke [open data](Open_Data "wikilink") bronnen zijn gebruikt voor het maken van de tabel:
+Twee belangrijke open data bronnen zijn gebruikt voor het maken van de tabel:
 
 - OpenStreetMap (verder: [[OSM]]) en Nationaal Wegen Bestand (verder: [[NWB]]) voor de wegen
 - De Basisregistraties Adressen en Gebouwen (verder: de [BAG](https://github.com/ObjectVision/BAG-Tools/wiki) voor de herkomst/bestemmingslocaties
@@ -23,7 +22,6 @@ Voor loopafstanden zouden we OSM aanraden, hierin zijn ook belangrijke looppaden
 Wegen uit België, Nordrhein-Westfalen en NiederSachsen, die van invloed zijn op de reisafstanden tussen Nederlandse PC4 gebieden, hebben we toegevoegd. Deze komen net als in 2011 uit OSM. Deze buitenlandse OSM wegen zijn verbonden met het NWB.
 
 Het NL netwerk, gekoppeld met de buitenlande wegen, resulteerde in een niet volledig verbonden netwerk. Zo ontbraken bootverbindingen naar Waddeneilanden, waardoor deze eilanden subnetwerken vormden. Om dit probleem op te lossen zijn:
-
 - handmatig bootverbindingen naar de Waddeneilanden in het netwerk opgenomen.
 - weggelaten niet verbonden subnetwerken, zoals ventwegen en losse wegsegmenten op industriegebieden.
 
