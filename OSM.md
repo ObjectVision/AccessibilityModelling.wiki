@@ -6,7 +6,7 @@ Reeds meer dan 20 miljoen kilometer wegen, fiets- en voetpaden werden in kaart g
 
 ## inhoud
 
-De primaire entiteit van OSM is het weg/padsegment. Per segment worden gegevens verzameld als wegtype, naam, wel of geen eenrichtingsweg. De segmenten in OSM zijn beschikbaar als [arcs](Arc "wikilink"), geschikt voor [netwerk analyses.](Network_functions "wikilink")
+De primaire entiteit van OSM is het weg/padsegment. Per segment worden gegevens verzameld als wegtype, naam, wel of geen eenrichtingsweg. De segmenten in OSM zijn geschikt voor netwerk analyses.
 
 Naast wegsegmenten onderscheidt OSM ook spoorwegen, natuur en gebouwen.
 
