@@ -1,5 +1,3 @@
-## introduction
-
 An [origin/destination matrix (trip table)](wikibooks:Fundamentals_of_Transportation/Destination_Choice "wikilink") relates origins to destinations. The relation is the travel [[impedance]], usually based on [[network]] calculations.
 
 ## matrix versus table
