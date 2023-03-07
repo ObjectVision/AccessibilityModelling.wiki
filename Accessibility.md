@@ -11,11 +11,9 @@ Attraction_{j} \\cdot p_{ij} \\\\ Accessibility_{i} &:=
 \\sum\\limits_{j} { pot_{ij} } \\end{align} $$
 
 where:
--   *i*= index of origin zones
--   *j*= index of destination zones
--   *f*(*d*<sub>*i**j*</sub>)= decreasing function (so that nearer or
-    less expensive places are weighted no less than farther or more
-    expensive places) of generalized travel costs, aka Impedance.
+- *i*= index of origin zones
+- *j*= index of destination zones
+- *f*(*d*<sub>*ij*</sub>)= decreasing function (so that nearer or less expensive places are weighted no less than farther or more expensive places) of generalized travel costs, aka Impedance.
 
 # travel potential
 
