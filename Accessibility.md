@@ -6,9 +6,7 @@ Accessibility of a location can be defined as an aggregation of Attraction Poten
 
 The attraction potential for an origin-destination relation is defined by the combination of the the travel potential with the attraction of that destination.
 
-$$ \\begin{align} p_{ij} &:= f(d_{ij}) \\\\ pot_{ij} &:=
-Attraction_{j} \\cdot p_{ij} \\\\ Accessibility_{i} &:=
-\\sum\\limits_{j} { pot_{ij} } \\end{align} $$
+$$ \\begin{align} p_{ij} &:= f(d_{ij}) \\\\ pot_{ij} &:= Attraction_{j} \\cdot p_{ij} \\\\ Accessibility_{i} &:= \\sum\\limits_{j} { pot_{ij} } \\end{align} $$
 
 where:
 - ***i*** = index of origin zones
