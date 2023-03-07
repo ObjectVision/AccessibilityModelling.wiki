@@ -56,27 +56,27 @@ When an outgoing link of node ***i*** to node ***j*** has a probability ***P***<
 
 See also: [Markov chains on wikipedia](https://en.wikipedia.org/wiki/Markov_chain) or [here](https://medium.com/analytics-vidhya/google-page-rank-and-markov-chains-d65717b98f9c)
 
-If a network has *n* nodes with an average of *k* outgoing links, and having distribution *π*<sub>*i**t*</sub>, calculating $\pi\_{j,t+1} := \sum\limits\_{i} {P\_{ij} \cdot \pi\_{it}}$ can be done easily with a simple array lookup(index), multiplication and partitioned summation in *O*(*n**k*) time.
+If a network has ***n*** nodes with an average of ***k*** outgoing links, and having distribution ***π***<sub>***it***</sub>, calculating $\pi\_{j,t+1} := \sum\limits\_{i} {P\_{ij} \cdot \pi\_{it}}$ can be done easily with a simple array lookup(index), multiplication and partitioned summation in ***O***(***nk***) time.
 
-If a network has \\(n\\) nodes with an average of \\(k\\) outgoing
-links, and having distribution \\(\\pi_{it}\\), calculating
-\\(\\pi_{j,t+1} := \\sum\\limits_{i} {P_{ij} \\cdot \\pi_{it}}\\)
-can be done easily with a simple array lookup(index), multiplication and
-partitioned summation in \\(O\\left(nk\\right)\\) time.
+<pre>
+attribute&lt;float64&gt; link_probability(  link)  := 1.0 / float64(pcount(link_F1));// P_ij
+attribute&lt;float64&gt; node_probability_0 (node) := 1.0 / pcount(node);
+attribute&lt;float64&gt; node_probability_1 (node) := sum(node_probabilty_0[link_F1] * link_probability, link_F2);
+</pre>
 
-` attribute`<float64>` link_probability(link) := 1.0 / float64(`[`pcount`](pcount "wikilink")`(link_F1); // P_ij`
-` attribute`<float64>` node_probability_0(node)):= 1.0 / pcount(node);`
-` attribute`<float64>` node_probability_1(node)e:= sum(  node_probabilty_0[ link_F1 ] * link_probability, link_F2);`
+By applying the last line iteratively, we can calculate ***p***<sub>***it***</sub> iteratively with for_each ***t***.
 
-By applying the last line iteratively, we can calculate
-*p*<sub>*i**t*</sub> iteratively with for_each *t*.
-
-` ...`
-` unit`<uint32>` t: nrofrows = 100 { attribute`<string>` name := 't'+string(ID(t)); }`
-` container iteration := for_each_nedv(t/name, `
-`    'sum(  '+MakeDefined(t/name[ID(iter)-1], 'node_probability_0')+'[ link_F1 ] * link_probability, link_F2)'`
-` ,   node, float64);`
+<pre>
+...
+unit&lt;uint32&gt; t: nrofrows = 100 {
+   attribute<string> name := 't' + string(id(t)); 
+}
+container iteration := for_each_nedv(t/name, 
+     sum(' + MakeDefined (t/name[ID(iter)-1], 'node_probability_0') + '[link_F1] * link_probability, link_F2)'
+     , node
+     , float64);
+</pre>
 
 # external links
 
--   [Accessibility measures: review and applications. Evaluation of accessibility impacts of land-use transportation scenarios, and related social and economic impact, Geurs KT ; Ritsema van Eck JR, pbl](http://www.pbl.nl/en/publications/2001/Accessibility_measures__review_and_applications).
+- [Accessibility measures: review and applications. Evaluation of accessibility impacts of land-use transportation scenarios, and related social and economic impact, Geurs KT ; Ritsema van Eck JR, pbl](http://www.pbl.nl/en/publications/2001/Accessibility_measures__review_and_applications).
