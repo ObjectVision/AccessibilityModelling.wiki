@@ -4,7 +4,10 @@ Dit geldt alleen voor wegen die voorzien van een straatnaam of nummer, inclusief
 
 ## toepassingen
 
-Het nationaal wegenbestand is geschikt voor [network functies](Network_functions "wikilink"), maar kent twee beperkingen:
+Het nationaal wegenbestand is geschikt voor netwerk analyse, maar kent twee beperkingen:
 
 - Het is alleen beschikbaar voor Nederland, bedenk dat zelfs veel 'snelste' routes binnen Nederland door België of Duitsland lopen
 - Het bestand bevat geen fiets/wandelpaden en is dus alleen geschikt voor automobiliteit
+
+## alternatief
+- [[OSM]]
