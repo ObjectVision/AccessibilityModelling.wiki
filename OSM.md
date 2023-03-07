@@ -1,4 +1,4 @@
-[[Images/OSM_wegtypes_small.png]]
+[[images/OSM_wegtypes_small.png]]
 
 [Open Street Map](https://www.openstreetmap.org) is een wereldwijd project met als doel om vrij beschikbare en bewerkbare geografische data te verzamelen, met name wegen, fiets- en voetpaden.
 
