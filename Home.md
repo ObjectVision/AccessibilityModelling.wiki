@@ -20,7 +20,7 @@ Much attention has been given to make network calculations fast and efficient. T
 
 - [[Accessibility]] measures are calculated and used as driving factors for Land Use Modelling
 - [[Origin Destination matrix (trip table)]] for many applications
-- In our projects in the [social domain](Social_Domain "wikilink"), distances from houses to services are calculated. These distances are important suitability factors for housing for persons with mobility issues.
+- In our projects in the [social domain](https://woonzorgwijzer.nl), distances from houses to services are calculated. These distances are important suitability factors for housing for persons with mobility issues.
 
 ## downloads
 - [[PC4 travel time matrix for Nederland van Boven]] (in Dutch)
