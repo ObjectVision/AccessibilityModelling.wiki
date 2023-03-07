@@ -4,7 +4,7 @@
  - [[Accessibility]]
  - [[Applications]]
 #### Data sources:
- - [[OSM]]
- - [[NWB]]
+ - [[OSM]] (Dutch)
+ - [[NWB]] (Dutch)
 
 
