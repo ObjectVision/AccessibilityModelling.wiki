@@ -18,7 +18,7 @@ where:
 A distance decay function defines the relation between travel impedance *d*<sub>*i**j*</sub> and travel potential *p*<sub>*i**j*</sub>. The distance decay function must be decreasing. Travel Potential can be calculated with the GeoDMS from travel impedance tables.
 
 Examples of used distance decay functions are:
-- inverse: ***d*** → 1/***d*** = *d***<sup>−1</sup>
+- inverse: ***d*** → 1/***d*** = ***d***<sup>−1</sup>
 - inverse squared: ***d*** → 1/***d***<sup>2</sup> = ***d***<sup>−2</sup>
 - Power-b: ***d*** → ***d***<sup>−*b*</sup>
 - cut-off: ***d*** → ***if*** ***d*** \< ***d***<sub>***max***</sub> ***then*** 1 ***else*** 0
