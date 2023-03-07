@@ -1,10 +1,12 @@
 [[images/Accessibility_w400.png]]
 
-[[Accessibility]] in spatial applications is the quality of being easy to reach (a) destination location(s). It is an important driving factor in [Land Use Modelling](https://github.com/ObjectVision/LandUseModelling/wiki) and also relevant for many other applications.
+[[Accessibility]] in spatial applications is the quality of how easy it is to reach (a) destination location(s). 
+
+It is an important driving factor in [Land Use Modelling](https://github.com/ObjectVision/LandUseModelling/wiki) and also relevant for many other applications.
 
 ## impedance
 
-In accessibility analyses, [impedances](https://github.com/ObjectVision/GeoDMS/wiki/Impedance) are calculated between origin and destination locations. An impedance can e.g. be the distance, the travel time, the travel costs.   
+In accessibility analyses, [impedances](https://github.com/ObjectVision/GeoDMS/wiki/Impedance) are calculated between origin and destination locations. An impedance can e.g. be distance, travel time or travel cost.   
 
 An important distinction need to be made between:
 - impedances in a [Euclidean space ](https://en.wikipedia.org/wiki/Euclidean_space) (as the crow flies)
