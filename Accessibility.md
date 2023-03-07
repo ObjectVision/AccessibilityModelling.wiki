@@ -51,6 +51,8 @@ Depending on the required accessibility measure (e.g. based on distance, time, t
 
 # Centrality by random walker distributions (markov modelling)
 
+<nowiki>When an outgoing link of node \(i\) to node \(j\) has a probability \(P_{ij}\) of being chosen by a random walker at node \(i\) with \(\sum\limits_{j} {P_{ij}} = 1\) for each \(i\), a random walker starting at node \(i\) with probability state vector \(\pi_{0}\) with \(\pi_{i0}\) indicating the probability of the walker being in node \(i\) at stage 0, will in stage \(t\) (i.e. after \(t\) steps) be in node \(j\) with probability \(\left(P^t \cdot \pi_{0}\right)_j\), which converges to a stationary markov distribution which is independent of the starting state for a fully connected network. This stationary distribution can be considered as a measure of centrality for a connected set of nodes.</nowiki>
+
 When an outgoing link of node ***i*** to node ***j*** has a probability \\(***P_{ij}**\\) of being chosen by a random walker at node ***i*** with \\(\\sum\\limits_{***j***} {***P_{ij}***} = 1\\) for each ***i***, a random walker starting at node ***i*** with probability state vector \\(\\pi_{0}\\) with \\(\\pi_{i0}\\) indicating the probability of the walker being in node \\(i\\) at stage 0, will in stage \\(t\\) (i.e. after \\(t\\)
 steps) be in node \\(j\\) with probability \\(\\left(P^t \\cdot
 \\pi_{0}\\right)_j\\), which converges to a stationary markov
