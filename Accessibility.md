@@ -18,13 +18,13 @@ where:
 A distance decay function defines the relation between travel impedance *d*<sub>*i**j*</sub> and travel potential *p*<sub>*i**j*</sub>. The distance decay function must be decreasing. Travel Potential can be calculated with the GeoDMS from travel impedance tables.
 
 Examples of used distance decay functions are:
--   inverse: ***d*** → 1/***d*** = *d***<sup>−1</sup>
--   inverse squared: ***d*** → 1/***d***<sup>2</sup> = ***d***<sup>−2</sup>
--   Power-b: ***d*** → ***d***<sup>−*b*</sup>
--   cut-off: ***d*** → ***if*** ***d*** \< ***d***<sub>***max***</sub> ***then*** 1 ***else*** 0
--   Log-logistic \[d in minutes travel time\]:
+- inverse: ***d*** → 1/***d*** = *d***<sup>−1</sup>
+- inverse squared: ***d*** → 1/***d***<sup>2</sup> = ***d***<sup>−2</sup>
+- Power-b: ***d*** → ***d***<sup>−*b*</sup>
+- cut-off: ***d*** → ***if*** ***d*** \< ***d***<sub>***max***</sub> ***then*** 1 ***else*** 0
+- Log-logistic \[d in minutes travel time\]:
     ***d*** → 1/(1+***e***<sup>***a*** + ***b*** ln ***d***</sup>) = 1/(1+***e***<sup>***a***</sup>***d***<sup>***b***</sup>) = ***e***<sup>−***a***</sup>***d***<sup>−***b***</sup>/(***e***<sup>−***a***</sup>***d***<sup>−***b***</sup>+***e***<sup>0</sup>***d***<sup>0</sup>)
-    -   with ***a*** =  − 6.899 and ***b*** = 2.326 for potential to jobs and employees, see [Geurs & van Eck, 2001](http://www.pbl.nl/en/publications/2001/Accessibility_measures__review_and_applications)
+    - with ***a*** =  − 6.899 and ***b*** = 2.326 for potential to jobs and employees, see [Geurs & van Eck, 2001](http://www.pbl.nl/en/publications/2001/Accessibility_measures__review_and_applications)
 
 # travel impedance
 
@@ -57,7 +57,7 @@ See also: [Markov chains on wikipedia](https://en.wikipedia.org/wiki/Markov_chai
 If a network has ***n*** nodes with an average of ***k*** outgoing links, and having distribution ***π***<sub>***it***</sub>, calculating $\pi\_{j,t+1} := \sum\limits\_{i} {P\_{ij} \cdot \pi\_{it}}$ can be done easily with a simple array lookup(index), multiplication and partitioned summation in ***O***(***nk***) time.
 
 <pre>
-attribute&lt;float64&gt; link_probability(  link)  := 1.0 / float64(pcount(link_F1));// P_ij
+attribute&lt;float64&gt; link_probability   (link) := 1.0 / float64(pcount(link_F1));// P_ij
 attribute&lt;float64&gt; node_probability_0 (node) := 1.0 / pcount(node);
 attribute&lt;float64&gt; node_probability_1 (node) := sum(node_probabilty_0[link_F1] * link_probability, link_F2);
 </pre>
