@@ -16,5 +16,5 @@ With the GeoDMS matrices can be transformed to tables and vice versa, see the co
 
 ## applications
 
-We calculated s [[PC4 travel time matrix for Nederland van Boven]] (in Dutch). This matrix contains the travel time from each postal zone
-(PC4) to each other zone in The Netherlands. The matrix is e.g.used for [this analysis on nu.nl](https://www.nu.nl/binnenland/2684618/bereikbaarheid-in-nederland.html?redirect=1)
+We calculated a [[PC4 travel time matrix for Nederland van Boven]] (in Dutch). This matrix contains the travel time from each postal zone
+(PC4) to each other zone in The Netherlands. The matrix is e.g. used for [this analysis on nu.nl](https://www.nu.nl/binnenland/2684618/bereikbaarheid-in-nederland.html?redirect=1)
