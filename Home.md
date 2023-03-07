@@ -1,6 +1,6 @@
 [[images/Accessibility_w400.png]]
 
-[[Accessibility]] is an important driving factor in [Land Use Modelling](https://github.com/ObjectVision/LandUseModelling/wiki). But modelling accessibility is also relevant in many other applications.
+[[Accessibility]] in spatial applications is the quality of being easy to reach (a) destination location(s). It is an important driving factor in [Land Use Modelling](https://github.com/ObjectVision/LandUseModelling/wiki), but relevant relevant for many other applications.
 
 ## network
 
