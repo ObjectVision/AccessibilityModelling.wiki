@@ -2,9 +2,15 @@
 
 [[Accessibility]] in spatial applications is the quality of being easy to reach (a) destination location(s). It is an important driving factor in [Land Use Modelling](https://github.com/ObjectVision/LandUseModelling/wiki), but relevant relevant for many other applications.
 
-## network
+## impedance
 
-Accessibility is usually analysed using [graphs](https://en.wikipedia.org/wiki/Graph_theory).
+In Accessibility analyses, [impedances](https://github.com/ObjectVision/GeoDMS/wiki/Impedance) are calculated between origin and destination locations. An impedance can e.g. be the distance, the travel time, the travel costs.   
+
+An important distinction need to be made between:
+- impedances in a [Euclidean space ](https://en.wikipedia.org/wiki/Euclidean_space) (as the crow flies)
+- impedances over a [network typology](https://en.wikipedia.org/wiki/Graph_theory)  
+
+
 
 The GeoDMS contains [network functions](network_functions "wikilink") to build a network topology, that can be used in e.g. a [dijkstra function](Dijkstra_general "wikilink") to calculate the shortest path or impedances in an [origin/destination matrix (trip table).](wikibooks:Fundamentals_of_Transportation/Destination_Choice "wikilink")
 
