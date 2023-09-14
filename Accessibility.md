@@ -1,17 +1,19 @@
 [Accessibility](http://en.wikipedia.org/wiki/Accessibility#Transportation) is a key factor in the attractiveness of locations for [Land Use Allocation](https://github.com/ObjectVision/LandUseModelling/wiki/Allocation). A highly accessible location is well connected to other locations that are relevant for a specified purpose or set of purposes.
 
-Accessibility of a location can be defined as an aggregation of Attraction Potentials of destinations. Aggregation can be done by summation (1-norm if all attractions add up), or taking the maximum (+INF norm if only the best accessibility counts) or something in-between. See also [Minkowski distance](http://en.wikipedia.org/wiki/Minkowski_distance) and [p-norms](http://en.wikipedia.org/wiki/Lp_space#The_p-norm_in_finite_dimensions).
+Accessibility of a location can be defined as an aggregation of Attraction Potentials of destinations. Aggregation can be done by summation (1-norm if all attractions add up), or taking the maximum (+INF norm if only the best accessibility counts) or something in between. See also [Minkowski distance](http://en.wikipedia.org/wiki/Minkowski_distance) and [p-norms](http://en.wikipedia.org/wiki/Lp_space#The_p-norm_in_finite_dimensions).
 
 # attraction potential
 
-The attraction potential for an origin-destination relation is defined by the combination of the the travel potential with the attraction of that destination.
+The attraction potential for an origin-destination relation is defined by the combination of the travel potential with the attraction of that destination.
 
-$$ \\begin{align} p_{ij} &:= f(d_{ij}) \\\\ pot_{ij} &:= Attraction_{j} \\cdot p_{ij} \\\\ Accessibility_{i} &:= \\sum\\limits_{j} { pot_{ij} } \\end{align} $$
+- $p_{ij} := f(d_{ij}) $
+- $pot_{ij} := Attraction_{j} \\cdot p_{ij}$
+- $Accessibility_{i} := \\sum \\limits_{j} { pot_{ij}} $
 
 where:
-- ***i*** = index of origin zones
-- ***j*** = index of destination zones
-- ***f***(***d***<sub>***ij***</sub>) = decreasing function (so that nearer or less expensive places are weighted no less than farther or more expensive places) of generalized travel costs, aka Impedance.
+- $i$ = index of origin zones
+- $j$ = index of destination zones
+- $f(d_{ij})$ = decreasing function (so that nearer or less expensive places are weighted no less than farther or more expensive places) of generalized travel costs, also known as the impedance.
 
 # travel potential
 
