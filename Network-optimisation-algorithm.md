@@ -2,7 +2,7 @@
 - OD-connection-road =  the link from/to an origin/destination point. Result of a connect-operator.
 - NodeSet = set of nodes in the network. This is unchanged from the beginning to the end of the script
 - LinkSet = set of links between nodes in the network. This is repeatedly created in each iteration
-- JunctionFreeSection = a set of links that are together a link without junctions. 
+- JunctionFreeSection = a set of links that together form a link without junctions. 
 
 # Detailed description
 
