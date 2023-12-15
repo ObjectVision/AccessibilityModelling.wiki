@@ -1,26 +1,18 @@
-# Overview
-
-- make sure links are not doubled (i.e., with a return trip), and reverse the start and end nodes if necessary.
-- transform link set from arcs to segments (i.e. links with only two nodes).
-- remove dead ends in the network (if a node has only one link)
-- remove nodes from a junction-free section and aggregate relevant data field (original link length and impedance)
-- repeat removing dead-end and junction-free sections until no more nodes are removed.
-
 # Glossary
 - OD-connection-road =  the link from/to an origin/destination point. Result of a connect-operator.
-- NodeSet = set of a nodes in the network. This is unchanged from the beginning to the end of the script
+- NodeSet = set of nodes in the network. This is unchanged from the beginning to the end of the script
 - LinkSet = set of links between nodes in the network. This is repeatedly created in each iteration
 - JunctionFreeSection = a set of links that are together a link without junctions. 
 
 # Assumptions
-1. A node can be deleted if the number of connecting links == 2, while it is not an OD-connection-link
-2. A node is a dead-end if the `pcount(LinkSet/F1) + pcount(LinkSet/F2) == 1`, while it is not an OD-point.
+
+
 
 # Detailed description
 
 ![image](https://github.com/ObjectVision/AccessibilityModelling/assets/48675272/3075b579-d362-49b6-9856-cfa1a6b6b28b)
 
-_In this image, nodes 1 and 2, and 4 to 8 are regular nodes in the network. Nodes 3 and 9 are OD-points. Links a, and c to g are regular links, and b and h are OD-links._
+_In this image, nodes 1 and 2 and 4 to 8 are regular nodes in the network. Nodes 3 and 9 are OD-points. Links a and c to g are regular links, and b and h are OD-links._
 
 ## Prep
 We use iterations, where in Iter0, we start with the _LinkSet_src_ from the _CreateInitialLinkSet_. In later iterations, we start with the _IntermediateLinkSet_ from the previous iteration.
@@ -28,7 +20,7 @@ We use iterations, where in Iter0, we start with the _LinkSet_src_ from the _Cre
 The unique locations are constant over the iterations. However, the _LinkSet_ is not constant over iterations, so we need a new Link_rel in the location set. In the NodeSet, which is the same domain as the _NodeSet_src_ and thus constant over the iterations, we define the nodes that can be deleted. 
 
 ## Identify WillBeDeleted nodes
-The first step is to identify the nodes that can be deleted because they are not junctions and not part of an OD-connection-link (assumption 1). And we defined the OD-connection-road as `pcount(uq_OD_points/Node_rel) != 0 || pcount(uq_OD_points/Node_rel_of_link_to_network) != 0`. If a node is used in the link between an OD-point and the network, it is an OD-connection-road-node. 
+The first step is to identify the nodes that can be deleted because they are not junctions (number of connecting links == 2) and are not part of an OD-connection-link (If a node is used in the link between an OD-point and the network, it is an OD-connection-road-node).
 
 In this case, junctions 6 and 7 have only 2 connecting roads and are not OD-connecting-points. And are therefore earmarked as WillBeDeleted.
 
