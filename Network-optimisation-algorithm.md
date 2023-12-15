@@ -8,16 +8,17 @@
 
 # Glossary
 - OD-connection-road =  the link from/to an origin/destination point. Result of a connect-operator.
-- 
+- NodeSet = set of a nodes in the network. This is unchanged from the beginning to the end of the script
+- LinkSet = set of links between nodes in the network. This is repeatedly created in each iteration
 
 # Assumptions
-1. A node can be deleted if the number of connecting links == 2, while it is not a OD-connectionlink
+1. A node can be deleted if the number of connecting links == 2, while it is not an OD-connection-link
 
 # Details
 
-We use iterations, where in Iter0, we start with the LinkSet_src from the CreateInitialLinkSet. In later iterations we start with the IntermediateLinkSet from the previous iteration.
+We use iterations, where in Iter0, we start with the LinkSet_src from the CreateInitialLinkSet. In later iterations, we start with the IntermediateLinkSet from the previous iteration.
 
-The unique locations are constant over the iterations. However, the LinkSet is not constant over iterations, so we need a new Link_rel in each Locations set.
+The unique locations are constant over the iterations. However, the LinkSet is not constant over iterations, so we need a new Link_rel for in the location set.
 
 In the NodeSet, which is the same domain as the NodeSet_src and thus constant over the iterations, we define the nodes that can be deleted. The WillBeDeleted
 
