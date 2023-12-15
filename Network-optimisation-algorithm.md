@@ -4,10 +4,6 @@
 - LinkSet = set of links between nodes in the network. This is repeatedly created in each iteration
 - JunctionFreeSection = a set of links that are together a link without junctions. 
 
-# Assumptions
-
-
-
 # Detailed description
 
 ![image](https://github.com/ObjectVision/AccessibilityModelling/assets/48675272/3075b579-d362-49b6-9856-cfa1a6b6b28b)
