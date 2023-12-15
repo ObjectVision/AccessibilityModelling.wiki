@@ -36,6 +36,9 @@ destinations.
 - remove nodes from a junction-free section, and aggregate relevant data field (original link length and impedance)
 - repeat removing dead-end and junction-free sections until no more nodes are removed.
 
+[[See here for a detailed description of the algorithm|Network optimisation algorithm]]
+
+
 ## Creating Origin-Destination matrices
 
 Finding the path with the lowest impedance from A to B is relatively easy with Dijkstra's algorithm. However, for many applications, it is very useful to calculate this for a large set of origins and/or destinations.
