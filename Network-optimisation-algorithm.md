@@ -73,6 +73,7 @@ Repeat until nothing needs to be cleaned anymore.
 
 ![image](https://github.com/ObjectVision/AccessibilityModelling/assets/48675272/f06d0238-ed95-4d04-a886-a429c05aa519)
 
+_From the original 9 nodes, only 4 remain._
 
 
 
