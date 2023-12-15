@@ -14,25 +14,53 @@
 
 # Assumptions
 1. A node can be deleted if the number of connecting links == 2, while it is not an OD-connection-link
+2. A node is a dead-end if the `pcount(LinkSet/F1) + pcount(LinkSet/F2) == 1`, while it is not an OD-point.
 
 # Detailed description
 
-![image](https://github.com/ObjectVision/AccessibilityModelling/assets/48675272/8482999e-52e6-491a-b628-12167fec5766)
+![image](https://github.com/ObjectVision/AccessibilityModelling/assets/48675272/3075b579-d362-49b6-9856-cfa1a6b6b28b)
 
-_In this image, nodes 1 to 6 are regular nodes in the network. Node 7 is an OD-point. Links a to e are regular links, and f is an OD-link._
+_In this image, nodes 1 and 2, and 4 to 8 are regular nodes in the network. Nodes 3 and 9 are OD-points. Links a, and c to g are regular links, and b and h are OD-links._
 
 ## Prep
 We use iterations, where in Iter0, we start with the _LinkSet_src_ from the _CreateInitialLinkSet_. In later iterations, we start with the _IntermediateLinkSet_ from the previous iteration.
 
 The unique locations are constant over the iterations. However, the _LinkSet_ is not constant over iterations, so we need a new Link_rel in the location set. In the NodeSet, which is the same domain as the _NodeSet_src_ and thus constant over the iterations, we define the nodes that can be deleted. 
 
+## Identify WillBeDeleted nodes
+The first step is to identify the nodes that can be deleted because they are not junctions and not part of an OD-connection-link (assumption 1). And we defined the OD-connection-road as `pcount(uq_OD_points/Node_rel) != 0 || pcount(uq_OD_points/Node_rel_of_link_to_network) != 0`. If a node is used in the link between an OD-point and the network, it is an OD-connection-road-node. 
+
+In this case, junctions 6 and 7 have only 2 connecting roads and are not OD-connecting-points. And are therefore earmarked as WillBeDeleted.
+
 ## Identify JunctionFreeSections
-The first step is to identify the nodes that can be deleted because they are not junctions and not part of an OD-connection-link (assumption 1). That would be Node 5. 
 Then, we use the _NodeSet/WillBeDeleted_ to identify which links in the _LinkSet_ are part of the _JunctionFreeSection_. 
 - IsPartOfJunctionFreeSection is defined as the F1 **OR** the F2 WillBeDeleted. 
 - IsInsideJunctionFreeSection is defined as the F1 **AND** the F2 WillBeDeleted.
 - IsOnBorderOfJunctionFreeSection is defined as IsPartOfJunctionFreeSection **AND NOT** IsInsideJunctionFreeSection.
 - IsFinalLink = UnchangedLink are those links that will not change.
+
+In this case, links e, f, and g are IsPartOfJunctionFreeSection. Whereas, link f is the only one earmarked as IsInsideJunctionFreeSection. Furthermore, links e and g are IsOnBorderOfJunctionFreeSection.
+
+## LinksInsideJunctionFreeSection
+This is a subset of all links that are inside the JFS, as defined in the NodeSet. In our case, only link f. 
+We check these links using the connected_parts-operator, which links are together one JFS. 
+
+## ConnectorLink
+This set comprises all the links that are on the edges of the JFS. So, in this case, links e and g. Here we see which of the nodes is the one that WillBeDeleted, or the one which connects to the unchanged link. 
+
+## JunctionFreeSection
+From the connected_parts in LinksInsideJunctionFreeSection, we derive the distinct JunctionFreeSections. Here, we find the Connectorlinks on either side of the JFS and collect the relevant attributes from those links (e.g. impedance and length). Furthermore, here, we create a new F1 and F2 of the endpoints of the two connector links. In our example, from link e, node 4 is the endpoint, and from link g, node 8 is the endpoint. 
+
+We now aggregate the collected attribute values from the connector links with the links inside the JFS. Now, we have a new link, a straight line with all the attributes correctly aggregated. In our example, a link from node 4 to node 8. 
+
+![image](https://github.com/ObjectVision/AccessibilityModelling/assets/48675272/354834e4-b9fa-46f2-880d-3b200e61511e)
+
+
+## LinkSet_cleanedForJFS
+Now, we combine the unchanged links with the new straight-line JFS.  
+At this point, we check for deadends. If the F1 and F2 of this domain only occur once in the NodeSet and it is not an OD-point. If so, we earmark the link as ToBeOmitted. In the example, that is node 1 and 4. 
+We also check if a link is connected with itself if `F1 == F2`. 
+And lastly, we check for duplicates. 
 
 
 
