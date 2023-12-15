@@ -55,12 +55,24 @@ We now aggregate the collected attribute values from the connector links with th
 
 ![image](https://github.com/ObjectVision/AccessibilityModelling/assets/48675272/354834e4-b9fa-46f2-880d-3b200e61511e)
 
-
 ## LinkSet_cleanedForJFS
 Now, we combine the unchanged links with the new straight-line JFS.  
-At this point, we check for deadends. If the F1 and F2 of this domain only occur once in the NodeSet and it is not an OD-point. If so, we earmark the link as ToBeOmitted. In the example, that is node 1 and 4. 
+At this point, we check for deadends. If the F1 and F2 of this domain only occur once in the NodeSet and it is not an OD-point. If so, we earmark the link as ToBeOmitted. In the example, that is nodes 1 and 4. 
 We also check if a link is connected with itself if `F1 == F2`. 
 And lastly, we check for duplicates. 
+
+## IntermediateLinkSet
+From the LinkSet_cleanedForJFS, we omit all the links that are dead ends, duplicates, or connected with itself.
+
+![image](https://github.com/ObjectVision/AccessibilityModelling/assets/48675272/db4c01d1-492f-431f-918d-17ae28d77643)
+
+## Repeat
+Again, look for JunctionFreeSections and simplify them. Clean and look for deadends, duplicates and connections with itself. 
+
+Repeat until nothing needs to be cleaned anymore. 
+
+![image](https://github.com/ObjectVision/AccessibilityModelling/assets/48675272/f06d0238-ed95-4d04-a886-a429c05aa519)
+
 
 
 
