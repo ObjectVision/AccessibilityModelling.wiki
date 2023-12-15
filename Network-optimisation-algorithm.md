@@ -16,6 +16,10 @@
 
 # Details
 
+![image](https://github.com/ObjectVision/AccessibilityModelling/assets/48675272/8482999e-52e6-491a-b628-12167fec5766)
+
+_In this image, nodes 1 to 6 are regular nodes in the network. Node 7 is an OD-point. Links a to e are regular links, and f is an OD-link._
+
 We use iterations, where in Iter0, we start with the LinkSet_src from the CreateInitialLinkSet. In later iterations, we start with the IntermediateLinkSet from the previous iteration.
 
 The unique locations are constant over the iterations. However, the LinkSet is not constant over iterations, so we need a new Link_rel for in the location set.
