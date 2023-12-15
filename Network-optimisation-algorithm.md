@@ -45,9 +45,9 @@ We now aggregate the collected attribute values from the connector links with th
 
 ## LinkSet_cleanedForJFS
 Now, we combine the unchanged links with the new straight-line JFS.  
-At this point, we check for deadends. If the F1 and F2 of this domain only occur once in the NodeSet and it is not an OD-point. If so, we earmark the link as ToBeOmitted. In the example, that is nodes 1 and 4. 
-We also check if a link is connected with itself if `F1 == F2`. 
-And lastly, we check for duplicates. 
+- At this point, we check for deadends. If the F1 and F2 of this domain only occur once in the NodeSet and it is not an OD-point. If so, we earmark the link as ToBeOmitted. In the example, that is nodes 1 and 4. 
+- We also check if a link is connected with itself if `F1 == F2`. 
+- And lastly, we check for duplicates. N.B. at the moment, regardless of its direction.
 
 ## IntermediateLinkSet
 From the LinkSet_cleanedForJFS, we omit all the links that are dead ends, duplicates, or connected with itself.
