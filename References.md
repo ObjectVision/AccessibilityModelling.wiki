@@ -1,5 +1,3 @@
-# References
-
 ## Accessibility theory and measurement
 
 - Geurs, K.T. & van Wee, B. (2004). *Accessibility evaluation of land-use and transport strategies:
@@ -25,12 +23,21 @@
 
 ## Spatial interaction
 
+- Wilson, A.G. (1967). *A statistical theory of spatial distribution models.* Transportation Research
+  1(3), 253-269. The entropy maximising derivation.
+- Wilson, A.G. (1971). *A family of spatial interaction models, and associated developments.*
+  Environment and Planning A 3(1), 1-32. The four constrained models.
+- Alonso, W. (1978). *A theory of movements.* In: Hansen, N.M. (ed.), *Human Settlement Systems*,
+  Ballinger, Cambridge MA, 197-211. The General Theory of Movement.
+- Bikker, J.A. (1987). *An international trade flow model with substitution: an extension of the
+  gravity model.* Kyklos 40(3), 315-337. The same model derived independently.
+- Hua, C. (1999). *Rethinking the General Theory of Movement.* Discussion of the systemic variables.
+- Fotheringham, A.S. & O'Kelly, M.E. (1989). *Spatial Interaction Models: Formulations and
+  Applications.* Kluwer, Dordrecht.
 - [De Vries, J.J., Nijkamp, P. & Rietveld, P. (2000). *Alonso's theory of movements: developments in
   spatial interaction modeling.* Tinbergen Institute Discussion Paper
-  2000-062/3.](https://papers.tinbergen.nl/00062.pdf) The source text summarised in
+  2000-062/3.](https://papers.tinbergen.nl/00062.pdf) The review followed in
   [[Spatial Interaction Models]].
-- Wilson, A.G. (1971). *A family of spatial interaction models, and associated developments.*
-  Environment and Planning A 3(1), 1-32.
 
 ## Algorithms
 

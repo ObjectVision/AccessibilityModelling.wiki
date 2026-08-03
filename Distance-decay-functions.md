@@ -1,5 +1,3 @@
-# Distance decay functions
-
 A distance decay function defines the relation between travel impedance $d_{ij}$ and travel
 potential $p_{ij}$: how much less attractive a destination becomes as it gets further away. The
 function must be decreasing, so that nearer or cheaper destinations are weighted no less than

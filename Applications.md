@@ -1,5 +1,3 @@
-# Applications
-
 Accessibility indicators computed with the methods in this wiki are used across several domains.
 
 ## National, European and global network models
@@ -33,9 +31,38 @@ walking route is decisive. See [[Euclidean versus network distance]].
 
 ## Datasets
 
-- [[PC4 travel time matrix for Nederland van Boven]] (in Dutch), travel time from each PC4 postcode
-  zone to every other zone in the Netherlands. It was used among other things for a national
-  accessibility analysis on nu.nl and for the VPRO programme *Nederland van Boven*.
+### PC4 travel time matrix for the Netherlands
+
+Car travel times in minutes between all Dutch PC4 postcode zones, roughly 4,000 zones and over
+16 million origin destination pairs. It was computed for the VPRO multimedia project
+[Nederland van Boven](https://www.vpro.nl/programmas/nederland-van-boven.html) (2011) and updated in
+2019, and has since been used in national accessibility analyses in the press.
+
+Method notes worth knowing before using it:
+
+- The 2011 version was built entirely on [[OSM]]. The 2019 update uses the [[NWB]] for the Dutch road
+  network, which gives a more completely connected car network, supplemented with OSM roads in
+  Belgium, Nordrhein-Westfalen and Niedersachsen, because those affect fastest routes between Dutch
+  zones. For walking distances we would still recommend OSM, which includes footpaths.
+- Ferry connections to the Wadden islands were added by hand, since without them the islands form
+  separate subnetworks. Remaining disconnected fragments, such as service roads and isolated
+  segments on industrial estates, were dropped.
+- Speeds are assigned per road type, and passing a junction adds a penalty that grows with the
+  number of segments meeting there. See [[Travel speeds per mode]].
+- Each PC4 zone is represented not by its geometric centroid but by the weighted centre of its BAG
+  residential objects, which for accessibility questions is the more meaningful point. See
+  [[Zoning and spatial units]].
+
+Downloads, both under
+[CC BY-SA 3.0 NL](https://creativecommons.org/licenses/by-sa/3.0/nl/):
+
+- [Matrix and table, 29 January 2019](https://www.geodms.nl/downloads/OD/PC4_PC4_reistijden_20190129.zip)
+  (zip, 88 MB, two CSV files in matrix and table form)
+- [Original table, 6 December 2011](https://www.geodms.nl/downloads/OD/od_14_09_2011.zip)
+  (zip, 55 MB, one DBF file)
+
+### Other
+
 - Road distances from every BAG building to the nearest primary school, made available to
   [EduGIS](http://kaart.edugis.nl).
 

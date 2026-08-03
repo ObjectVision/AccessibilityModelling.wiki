@@ -1,5 +1,3 @@
-# Travel speeds per mode
-
 *(outline, to be written out)*
 
 Link impedance is normally length divided by an assigned speed. How that speed is assigned is one of

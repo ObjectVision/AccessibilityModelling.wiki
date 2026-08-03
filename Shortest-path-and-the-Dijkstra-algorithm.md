@@ -1,5 +1,3 @@
-# Shortest path and the Dijkstra algorithm
-
 [[images/Dijkstra_Animation.gif]]
 
 The shortest path being sought is not necessarily the one that minimises distance. It may minimise

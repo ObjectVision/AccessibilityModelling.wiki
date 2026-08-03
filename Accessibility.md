@@ -1,5 +1,3 @@
-# Accessibility
-
 [Accessibility](http://en.wikipedia.org/wiki/Accessibility#Transportation) is the extent to which
 the land use and transport system enables people or goods to reach activities or destinations.
 

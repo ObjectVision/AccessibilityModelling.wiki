@@ -1,5 +1,3 @@
-# Connecting origins and destinations to the network
-
 *(outline, to be written out)*
 
 Origins and destinations are points in space, and the network is a graph. Joining the two is done

@@ -1,5 +1,3 @@
-# Network centrality
-
 Accessibility indicators ask how well a location reaches destinations. Centrality measures ask how
 important a location is within the network itself, independently of what is located there. The two
 are related but not interchangeable: a motorway junction in an empty landscape is central but not

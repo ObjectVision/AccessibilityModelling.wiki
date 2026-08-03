@@ -1,5 +1,3 @@
-# Isochrones and catchment areas
-
 *(outline, to be written out)*
 
 An isochrone is the area reachable from a location within a given travel time. A catchment area, or

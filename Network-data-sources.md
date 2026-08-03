@@ -1,5 +1,3 @@
-# Network data sources
-
 Every accessibility study starts with a decision about network data. The choice constrains which
 modes can be modelled, which areas can be covered, and how much cleaning work follows.
 

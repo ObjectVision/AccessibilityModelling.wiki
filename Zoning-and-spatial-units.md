@@ -1,5 +1,3 @@
-# Zoning and spatial units
-
 Before any routing happens, a decision is made about what the origins and destinations are:
 individual addresses, postcode zones, municipalities, or grid cells. This decision introduces errors
 that no amount of routing precision can repair, and it is the most under reported source of
@@ -9,8 +7,8 @@ difference between accessibility studies.
 
 [[images/VerschilZwaartepuntAdresCentrum.png]]
 
-*The geometric centroid of a zone (left) versus a population weighted point derived from address
-data (right).*
+*Two ways to place the representative point of a zone. Grey triangles are the geometric centroids of
+Dutch PC4 areas; black dots are the weighted centres of the residential objects those areas contain.*
 
 When a zone is represented by a single point, every dwelling in it is treated as if it were at that
 point. Two distinct problems follow.
@@ -21,8 +19,9 @@ point. Two distinct problems follow.
   zone's radius, or the mean distance between address pairs inside the zone.
 - The representative point is a choice. A geometric centroid can fall in a lake, on an industrial
   estate, or outside the zone entirely for a horseshoe shaped municipality. A population weighted
-  point derived from address or building data is almost always better, and is what we use. See
-  [[PC4 travel time matrix for Nederland van Boven]] for a worked example.
+  point derived from address or building data is almost always better, and is what we use. The Dutch
+  PC4 travel time matrix in [[Applications]] places each zone at the weighted centre of its BAG
+  residential objects, as in the figure above.
 
 Aggregation error grows with zone size and with the heterogeneity inside the zone. It is largest in
 rural areas, where zones are big, which means it systematically distorts precisely the urban versus

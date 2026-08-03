@@ -61,8 +61,7 @@ but the methods themselves are software independent.
 
 ### 6. Applications
 
-- [[Applications]], projects and published indicators
-- [[PC4 travel time matrix for Nederland van Boven]] (in Dutch), downloadable dataset
+- [[Applications]], projects, published indicators and downloadable datasets
 
 ### Reference
 

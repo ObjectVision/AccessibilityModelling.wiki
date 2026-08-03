@@ -1,5 +1,3 @@
-# Building a routable network
-
 *(outline, to be written out)*
 
 A geographic file of road geometry is not yet a graph. This page will describe the step from

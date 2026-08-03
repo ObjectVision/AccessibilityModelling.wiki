@@ -1,5 +1,3 @@
-# Accessibility indicators
-
 There is no single "accessibility" number. There is a family of indicators, each answering a
 different question and each making different demands on data. This page puts them side by side.
 

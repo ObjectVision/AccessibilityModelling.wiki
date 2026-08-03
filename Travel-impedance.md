@@ -1,5 +1,3 @@
-# Travel impedance
-
 The [impedance](https://www.geodms.nl/docs/impedance-general.html) of an origin destination relation
 is the cost of travelling it: time, distance, money, effort, or a weighted combination. It is the
 quantity that routing minimises and that [[decay functions|Distance decay functions]] consume, so

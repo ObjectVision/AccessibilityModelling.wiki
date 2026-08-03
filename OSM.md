@@ -1,7 +1,5 @@
 [[images/OSM_wegtypes_small.png]]
 
-# OpenStreetMap (OSM)
-
 [OpenStreetMap](https://www.openstreetmap.org) is a worldwide project with the aim of collecting
 freely available and editable geographic data, in particular roads, cycle paths and footpaths.
 
@@ -48,8 +46,8 @@ routable car network per continent for the entire planet.
 ## Examples
 
 1. Using OSM and the [BAG](https://github.com/ObjectVision/BAG-Tools/wiki/BAG), a
-   [[PC4 travel time matrix for Nederland van Boven]] was produced, used among other things for the
-   VPRO programme *Nederland van Boven*.
+   [[PC4 travel time matrix|Applications]] was produced for the VPRO multimedia project
+   [Nederland van Boven](https://www.vpro.nl/programmas/nederland-van-boven.html).
 2. Using OSM and the BAG, road distances were calculated from every building in the BAG to the
    nearest primary school. The results were made available to
    [EduGIS](http://kaart.edugis.nl/nederland.html?x=569146.5881414&y=6817038.3811563&z=13&layers=Gebouwen%0A%09:Afstanden:afstand%20tot%20basisschool%20over%20de%20weg;Achtergrondlagen%0A%09:Google:Google%20Luchtfoto%27s).

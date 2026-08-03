@@ -1,5 +1,3 @@
-# Origin Destination matrix (trip table)
-
 An [origin destination matrix (trip table)](https://en.wikibooks.org/wiki/Fundamentals_of_Transportation/Destination_Choice) relates origins to destinations. The relation is the [[travel impedance|Travel impedance]], based on [Dijkstra](https://www.geodms.nl/docs/impedance-general.html) calculations, see [[Shortest path and the Dijkstra algorithm]].
 
 The OD matrix is the pivot of most accessibility work: routing produces it, and every location-based indicator in [[Accessibility indicators]] is an aggregation over it.
@@ -33,5 +31,6 @@ Choose the spatial units with this in mind; see [[Zoning and spatial units]].
 
 ## applications
 
-We calculated a [[PC4 travel time matrix for Nederland van Boven]] (in Dutch). This matrix contains the travel time from each postal zone
-(PC4) to each other zone in The Netherlands. The matrix was used for a national accessibility analysis on nu.nl, among other applications.
+We calculated a [[PC4 travel time matrix|Applications]] containing the travel time from each Dutch
+postcode zone (PC4) to every other zone, over 16 million pairs. It is available for download, see
+[[Applications]].

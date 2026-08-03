@@ -1,5 +1,3 @@
-# Public transport routing
-
 *(outline, to be written out)*
 
 Public transport breaks the assumption that makes road routing simple: impedance is not a property
@@ -20,7 +18,8 @@ dimensions at once: departure time, transfers, and fares across operators.
 - Fares: non additive cost across operators, and why this cannot be modelled as link impedance
 - Access and egress modes: walking or cycling to the stop, and combining them with the transit leg
   into a multimodal impedance
-- [[GTFS]] as input: from timetable feed to routable network
+- [[GTFS]] as input: from timetable feed to routable network, see
+  [Create a routable network from GTFS files](https://www.geodms.nl/networkmodel_pbl/docs/create-routable-network-from-gtfs-files.html)
 
 ## Related
 

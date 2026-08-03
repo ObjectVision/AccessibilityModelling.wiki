@@ -1,5 +1,3 @@
-# Nationaal Wegenbestand (NWB)
-
 The [Nationaal Wegenbestand](https://nl.wikipedia.org/wiki/Nationaal_Wegenbestand), the Dutch
 national road database, is a digital geographic dataset of all roads in the Netherlands. It includes
 roads managed by the national government, provinces, municipalities and water authorities.

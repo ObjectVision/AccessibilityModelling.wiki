@@ -1,5 +1,3 @@
-# Glossary
-
 | Term | Meaning |
 |---|---|
 | Accessibility | The ease with which relevant destinations can be reached from a location. See [[Accessibility]]. |

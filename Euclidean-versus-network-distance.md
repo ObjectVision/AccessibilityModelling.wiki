@@ -1,5 +1,3 @@
-# Euclidean versus network distance
-
 An important distinction runs through every accessibility study:
 
 - impedance in [Euclidean space](https://en.wikipedia.org/wiki/Euclidean_space), as the crow flies
