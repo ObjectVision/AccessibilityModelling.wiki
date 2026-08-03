@@ -29,6 +29,18 @@ a table rather than a matrix:
 
 Choose the spatial units with this in mind; see [[Zoning and spatial units]].
 
+## in the GeoDMS
+
+The [impedance functions](https://www.geodms.nl/docs/impedance-functions.html) produce either form.
+`impedance_matrix` returns the wide result, `impedance_table` the long one, and the
+[impedance options](https://www.geodms.nl/docs/impedance-options.html) `cut`, `limit` and `euclid`
+are what keep the long form from becoming the full product. The `od` section adds the route itself
+per pair, as a sequence of links.
+
+Requesting od-pair output is the expensive choice: without it, memory stays proportional to the
+network rather than to the number of pairs. See
+[impedance warning](https://www.geodms.nl/docs/impedance-warning.html).
+
 ## applications
 
 We calculated a [[PC4 travel time matrix|Applications]] containing the travel time from each Dutch

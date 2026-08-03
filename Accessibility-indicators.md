@@ -137,7 +137,26 @@ Whichever family you choose, state alongside the result:
 Two studies of the same region that differ on any of these are not comparable, however similar their
 maps look.
 
+## In the GeoDMS
+
+Families 1 to 3 fall out of an ordinary impedance call. The nearest destination measure is a cut off
+run, or [service_area](https://www.geodms.nl/docs/service_area.html) when you also want to know which
+destination it was. The cumulative and potential measures are aggregations over the resulting
+[[Origin Destination matrix (trip table)]].
+
+The potential measure is also produced directly as $D_i$ by the `interaction` section of the
+[impedance options](https://www.geodms.nl/docs/impedance-options.html), which computes it as a
+by-product of the flow model described in [[Spatial Interaction Models]]. That is usually the
+cheapest route to it, since the routing happens once.
+
+Family 4 has no single option. The demand side $D_j$ is a second impedance run with the roles of
+origins and destinations reversed, after which the two results are combined. Note that the
+interaction model constrains the origin side rather than the destination side, so it does not give
+you competition correction for free.
+
 ## Related
 
 - [[Distance decay functions]] · [[Spatial Interaction Models]] · [[Network centrality]]
 - [[Applications]], indicators as actually published
+- [Impedance functions](https://www.geodms.nl/docs/impedance-functions.html) and
+  [impedance options](https://www.geodms.nl/docs/impedance-options.html) on geodms.nl

@@ -19,7 +19,7 @@ modelling choices, the indicators and the pitfalls, independently of any single 
 | How was the Dutch national network model built, with which data and for which modes? | [Network model PBL](https://www.geodms.nl/networkmodel_pbl/) |
 | How is the worldwide network built from OSM, and what accessibility products does it produce? | [NetworkModel World](https://github.com/ObjectVision/NetworkModel_World/wiki) |
 | How is the European network used for school and service accessibility and location optimisation? | [NetworkModel EU](https://github.com/ObjectVision/NetworkModel_EU/wiki) |
-| Which GeoDMS operator or function do I use, and what is its syntax? | [geodms.nl documentation](https://www.geodms.nl/docs/network-functions.html) |
+| Which GeoDMS operator or function do I use, and what is its syntax? | [Network functions](https://www.geodms.nl/docs/network-functions.html) and [impedance options](https://www.geodms.nl/docs/impedance-options.html) on geodms.nl |
 
 Examples in this wiki use the [GeoDMS](https://www.geodms.nl) where a concrete implementation helps,
 but the methods themselves are software independent.

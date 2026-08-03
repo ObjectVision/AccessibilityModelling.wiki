@@ -50,9 +50,33 @@ Illustrations:
 - [The effect of historical railroad construction on travel times in the Netherlands](http://www.youtube.com/watch?v=fVo5UtBOntw)
 - Suriname's new infrastructure, and its effect on travel times to the interior
 
+## Two impedances at once
+
+The impedance that decides the route does not have to be the impedance you report. Travellers choose
+a route by travel time, but the indicator may be wanted in kilometres, in fuel, or in emissions.
+
+The GeoDMS supports this directly, as the
+[alternative impedance option](https://www.geodms.nl/docs/impedance-options.html): a second impedance
+per link is aggregated along the route that the first impedance selected, and it is that second
+value that enters the interaction and decay calculations. A third link attribute can be summed along
+the same route, which is how quantities such as distance travelled by road type, or exposure, are
+obtained per od-pair.
+
+The distinction is worth making explicit in any study, because a matrix labelled "distance" that was
+routed on time is a different object from one routed on distance.
+
 ## Implementation
 
 The GeoDMS calculates impedances with its
 [impedance functions](https://www.geodms.nl/docs/impedance-functions.html), either per origin point
 or as a full [[Origin Destination matrix (trip table)]]. Considerable effort has gone into making
 these calculations fast, which is what makes nationwide and continental matrices feasible.
+
+- [Impedance general](https://www.geodms.nl/docs/impedance-general.html), the algorithm and what the
+  functions produce
+- [Impedance key entities](https://www.geodms.nl/docs/impedance-key-entities.html), how nodes and
+  links are expected to be organised
+- [Impedance options](https://www.geodms.nl/docs/impedance-options.html), start and end points,
+  filters, alternative impedance and the interaction model
+- [Impedance warning](https://www.geodms.nl/docs/impedance-warning.html), what to watch for on very
+  large datasets

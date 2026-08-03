@@ -99,6 +99,39 @@ estimates. Instrumental variables or maximum likelihood are required.
   the doubly constrained model cannot represent that, and the GTM is the reason the distinction
   exists.
 
+## In the GeoDMS
+
+This is not only theory here. The GeoDMS implements the GTM directly, as the `interaction` section of
+the [impedance options](https://www.geodms.nl/docs/impedance-options.html), so a single impedance
+call can produce routing, accessibility and assigned flows in one pass. Its central expression is
+
+$$M_{ij} = v_i \cdot w_j \cdot t_{ij} \cdot D_i^{\alpha-1}, \qquad D_i = \sum_j w_j \cdot t_{ij}$$
+
+with $v_i$ a trip generation weight per origin, $w_j$ a trip distribution weight per destination and
+$t_{ij}$ the facility of movement, which is the decay function of
+[[Distance decay functions]]. Alongside the flows it returns $M_{ix}$ and $M_{xj}$ per zone and
+$LF_l$, the assigned flow per link.
+
+Three things are worth knowing before reaching for it.
+
+The destination side is not constrained: the implementation fixes $\beta_j = 1.0$. What the
+elasticity $\alpha$ then varies is the origin side. At $\alpha = 1$ the model is free, and at
+$\alpha = 0$ it is origin constrained, since $M_{ix} = v_i \cdot D_i^{\alpha}$ reduces to $v_i$.
+In Wilson's terms that spans the unconstrained and production constrained models and everything
+between, but not the attraction constrained or doubly constrained ones. If your destinations have
+hard capacities, this is the boundary to be aware of, and the competition corrected measures in
+[[Accessibility indicators]] are the practical alternative.
+
+$D_i$ is a potential accessibility measure, computed as a by-product. If an accessibility indicator
+is all you need, you do not need the flows.
+
+The notation differs from the review. GeoDMS follows Alonso's symbols rather than Wilson's, so the
+balancing factors appear as $D_i^{-1}$ and $C_j^{-1}$ where the review writes $A_i$ and $B_j$. The
+full set of rewrite rules is listed in
+[impedance links](https://www.geodms.nl/docs/impedance-links.html), and
+[impedance interaction potential](https://www.geodms.nl/docs/impedance-interaction-potential.html)
+shows how to recover $t_{ij}$ and $M_{ij}$ per od-pair from the returned results.
+
 ## Sources
 
 This summary follows the review by

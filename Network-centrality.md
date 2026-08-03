@@ -57,8 +57,24 @@ For reference, the random walk measure sits alongside the classical graph theore
 - Closeness centrality, the inverse of the mean shortest path impedance to all other nodes. This is
   the measure closest to a location based accessibility indicator with a uniform attraction.
 
+## Flow based centrality
+
+A third route to centrality is to assign modelled flows to the network and read off how much passes
+through each link. The `interaction` section of the
+[impedance options](https://www.geodms.nl/docs/impedance-options.html) produces exactly this as
+`Link_flow`, the sum of all origin destination flows whose route uses that link, and
+[trace_back](https://www.geodms.nl/docs/trace_back.html) gives the same quantity for a given set of
+routes.
+
+This is betweenness centrality with the pairs weighted by a spatial interaction model instead of
+counted equally, which for a road network is usually the more meaningful of the two. The theory is in
+[[Spatial Interaction Models]].
+
 ## Related
 
 - [[Accessibility indicators]]
 - [[Shortest path and the Dijkstra algorithm]]
 - [[Spatial Interaction Models]]
+- [connected_parts](https://www.geodms.nl/docs/connected_parts.html) and
+  [strongly_connected_components](https://www.geodms.nl/docs/strongly_connected_components.html),
+  for the connectivity assumptions the Markov measure depends on

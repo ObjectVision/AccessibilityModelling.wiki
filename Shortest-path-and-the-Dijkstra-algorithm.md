@@ -60,7 +60,24 @@ The GeoDMS provides [network functions](https://www.geodms.nl/docs/network-funct
 a network topology and [impedance functions](https://www.geodms.nl/docs/impedance-general.html) to
 compute impedances per origin point or as a full matrix. Considerable attention has gone into making
 these calculations fast and memory efficient, which is what allows impedances to be computed in very
-large networks within reasonable time.
+large networks within reasonable time. When no od-pair output is requested, memory stays proportional
+to the network and computation time to the number of nodes actually visited, which is what makes the
+cut off variant so much cheaper than it looks.
+
+The variants above map onto documented options rather than onto separate functions:
+
+| Here | In the GeoDMS |
+|---|---|
+| Origins and destinations | `startPoint` and `endPoint` in [impedance options](https://www.geodms.nl/docs/impedance-options.html), with optional departure and arrival impedance |
+| Cut off | `cut(OrgZone_max_imp)`, or `limit` to stop after enough destination mass has been reached |
+| Euclidean pre-filter | `euclid(maxSqrDist)`, the pre-filter described in [[Euclidean versus network distance]] |
+| Reconstructing the path | `node:TraceBack`, giving the parent link per node, and [trace_back](https://www.geodms.nl/docs/trace_back.html) for flow per link |
+| Nearest destination per node | [service_area](https://www.geodms.nl/docs/service_area.html) |
+
+See also [impedance key entities](https://www.geodms.nl/docs/impedance-key-entities.html) for how
+the node and link sets have to be organised, and
+[impedance warning](https://www.geodms.nl/docs/impedance-warning.html) for the limits on very large
+datasets.
 
 ## Related
 

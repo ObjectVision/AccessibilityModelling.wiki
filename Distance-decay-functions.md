@@ -48,8 +48,37 @@ of distant shops.
 Always report a sensitivity analysis over the parameters. If the policy conclusion flips between
 $b = 2.0$ and $b = 2.5$, that is a finding about the study, not a detail.
 
+## In the GeoDMS
+
+Inside the interaction model, the decay function is chosen through the
+[impedance options](https://www.geodms.nl/docs/impedance-options.html), which offer two forms.
+
+`dist_decay(gamma)` is the power family, $t_{ij} = d_{ij}^{-\gamma}$. Useful special cases are
+$\gamma = 1$ for the inverse, $\gamma = 0$ for no decay at all, which turns the interaction model
+into an unweighted count, and $\gamma = -1$ for a linear increase. Where $d_{ij} \le 0$ and
+$\gamma \neq 0$ the potential is set to zero rather than infinity, which is the implementation's
+answer to the near zero problem above; the `OrgZone_min` and `DstZone_min` options are the other
+answer, imposing a floor on the impedance.
+
+`dist_logit(alpha,beta,gamma)` is the log logistic form, extended with a term in $d$ itself:
+
+$$t_{ij} = \left(1+e^{\,alpha + beta \cdot \ln d_{ij} + gamma \cdot d_{ij}}\right)^{-1}$$
+
+At $gamma = 0$ this is exactly the log logistic function in the table above, so the Geurs & Ritsema
+van Eck parameters translate directly into `dist_logit(-6.899, 2.326, 0)` with $d$ in minutes. A
+non-zero $gamma$ adds an exponential tail on top of the power term, which thins the tail faster than
+the pure log logistic form at long distances.
+
+Note that the parameters are named in Latin characters in the documentation, deliberately, because
+the surrounding interaction options already use $\alpha$, $\beta$ and $\gamma$ for the elasticities.
+They are different quantities with the same names.
+
+Decay applies to the impedance used for the interaction, which need not be the impedance used to
+choose the route. See [[Travel impedance]].
+
 ## Related
 
 - [[Accessibility indicators]], where decay functions are used
 - [[Spatial Interaction Models]], estimating decay parameters from flow data
 - [[Travel impedance]], what goes into $d_{ij}$
+- [Impedance options](https://www.geodms.nl/docs/impedance-options.html), the implementation
