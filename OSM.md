@@ -1,32 +1,56 @@
 [[images/OSM_wegtypes_small.png]]
 
-[Open Street Map](https://www.openstreetmap.org) is een wereldwijd project met als doel om vrij beschikbare en bewerkbare geografische data te verzamelen, met name wegen, fiets- en voetpaden.
+# OpenStreetMap (OSM)
 
-Reeds meer dan 20 miljoen kilometer wegen, fiets- en voetpaden werden in kaart gebracht door het overnemen van gegevens van luchtfoto's, en zelf op pad te gaan met een GPS apparaat.
+[OpenStreetMap](https://www.openstreetmap.org) is a worldwide project with the aim of collecting
+freely available and editable geographic data, in particular roads, cycle paths and footpaths.
 
-## inhoud
+Well over 20 million kilometres of roads, cycle paths and footpaths have been mapped, by tracing
+aerial imagery and by contributors surveying on the ground with GPS devices.
 
-De primaire entiteit van OSM is het weg/padsegment. Per segment worden gegevens verzameld als wegtype, naam, wel of geen eenrichtingsweg. De segmenten in OSM zijn geschikt voor netwerk analyses.
+## Content
 
-Naast wegsegmenten onderscheidt OSM ook spoorwegen, natuur en gebouwen.
+The primary entity in OSM is the road or path segment. Per segment, attributes are recorded such as
+road type (`highway=*`), name, and whether it is one-way. These segments are suitable for network
+analysis. Alongside road segments, OSM also distinguishes railways, natural features and buildings.
 
-## beschikbaarheid
+## Availability
 
-- OSM kan on line geraadpleegd worden via [www.openstreetmap.org](https://www.openstreetmap.org) of [www.openstreetmap.nl](https://www.openstreetmap.nl).
-- De gegevens kunnen gedownload worden in verschillende formaten via verschillende sites, waaronder [download.geofabrik.de](https://download.geofabrik.de)
+- OSM can be consulted online via [www.openstreetmap.org](https://www.openstreetmap.org) or
+  [www.openstreetmap.nl](https://www.openstreetmap.nl).
+- The data can be downloaded in various formats from several sites, including
+  [download.geofabrik.de](https://download.geofabrik.de).
 
-## toepassingen
+## Strengths and limitations
 
-Wij gebruiken de OSM voor [[bereikbaarheidsanalyses|Home]].
+OSM is the default choice for accessibility modelling because it is global, free, and the only
+widely available source that also covers cycling and walking networks. Two caveats apply:
 
-Per wegtype is in samenwerking met de vakgroep [ruimtelijke economie van de VU](https://sbe.vu.nl/nl/index.aspx) een gemiddelde reissnelheid bepaald.
+- **Completeness varies geographically.** Urban Western Europe is close to exhaustive; rural areas
+  in some countries are not. Verify against a reference for the study area rather than assuming.
+- **Tagging is a convention, not a schema.** Speed limits, access restrictions and surface types
+  are inconsistently filled and occasionally implausible. Implausible values need correcting before
+  they become travel times — see [[Travel speeds per mode]].
 
-In combinatie met de lengte van de wegsegmenten worden reisafstanden en reistijden berekend van bijvoorbeeld woningen naar verschillende type voorzieningen.
+## Use
 
-## voorbeelden
+We use OSM for [[accessibility analyses|Home]].
 
-1.  Met behulp van OSM en de [BAG](https://github.com/ObjectVision/BAG-Tools/wiki/BAG) is een [[PC4 travel time matrix for Nederland van Boven]], die o.a. gebruikt is voor het VPRO programma Nederland van Boven.
-2.  Met behulp van OSM en de BAG zijn de afstanden berekend over de weg van ieder pand uit de BAG naar de dichtstbijzijnde basisschool. De resultaten zijn beschikbaar gesteld aan [EduGIS](http://kaart.edugis.nl/nederland.html?x=569146.5881414&y=6817038.3811563&z=13&layers=Gebouwen%0A%09:Afstanden:afstand%20tot%20basisschool%20over%20de%20weg;Achtergrondlagen%0A%09:Google:Google%20Luchtfoto%27s).
+An average travel speed per road type has been determined in collaboration with the
+[Department of Spatial Economics at the VU Amsterdam](https://sbe.vu.nl/nl/index.aspx). Combined
+with the length of the road segments, this yields travel distances and travel times from, for
+example, dwellings to various types of facilities.
 
-## alternatief
-- [[NWB]]
+## Examples
+
+1. Using OSM and the [BAG](https://github.com/ObjectVision/BAG-Tools/wiki/BAG), a
+   [[PC4 travel time matrix for Nederland van Boven]] was produced, used among other things for the
+   VPRO programme *Nederland van Boven*.
+2. Using OSM and the BAG, road distances were calculated from every building in the BAG to the
+   nearest primary school. The results were made available to
+   [EduGIS](http://kaart.edugis.nl/nederland.html?x=569146.5881414&y=6817038.3811563&z=13&layers=Gebouwen%0A%09:Afstanden:afstand%20tot%20basisschool%20over%20de%20weg;Achtergrondlagen%0A%09:Google:Google%20Luchtfoto%27s).
+
+## Alternatives
+
+- [[NWB]] — for car networks in the Netherlands
+- [[Network data sources]] — full comparison

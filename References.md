@@ -1,0 +1,54 @@
+# References
+
+## Accessibility theory and measurement
+
+- Geurs, K.T. & van Wee, B. (2004). *Accessibility evaluation of land-use and transport strategies:
+  review and research directions.* Journal of Transport Geography 12(2), 127–140. — the standard
+  reference for the four components and four measurement perspectives.
+- [Geurs, K.T. & Ritsema van Eck, J.R. (2001). *Accessibility measures: review and applications.
+  Evaluation of accessibility impacts of land-use transportation scenarios, and related social and
+  economic impact.* RIVM/PBL.](http://www.pbl.nl/en/publications/2001/Accessibility_measures__review_and_applications)
+  — source of the log-logistic decay parameters used in [[Distance decay functions]].
+- Handy, S.L. & Niemeier, D.A. (1997). *Measuring accessibility: an exploration of issues and
+  alternatives.* Environment and Planning A 29(7), 1175–1194.
+- Hansen, W.G. (1959). *How accessibility shapes land use.* Journal of the American Institute of
+  Planners 25(2), 73–76. — the origin of the potential measure.
+- Hägerstrand, T. (1970). *What about people in regional science?* Papers of the Regional Science
+  Association 24, 6–21. — the basis of person-based measures.
+
+## Competition-corrected measures
+
+- Shen, Q. (1998). *Location characteristics of inner-city neighborhoods and employment
+  accessibility of low-wage workers.* Environment and Planning B 25(3), 345–365.
+- Luo, W. & Wang, F. (2003). *Measures of spatial accessibility to health care in a GIS environment.*
+  Environment and Planning B 30(6), 865–884. — the two-step floating catchment area method.
+
+## Spatial interaction
+
+- [De Vries, J.J., Nijkamp, P. & Rietveld, P. (2000). *Alonso's theory of movements: developments in
+  spatial interaction modeling.* Tinbergen Institute Discussion Paper
+  2000-062/3.](https://papers.tinbergen.nl/00062.pdf) — the source text summarised in
+  [[Spatial Interaction Models]].
+- Wilson, A.G. (1971). *A family of spatial interaction models, and associated developments.*
+  Environment and Planning A 3(1), 1–32.
+
+## Algorithms
+
+- Dijkstra, E.W. (1959). *A note on two problems in connexion with graphs.* Numerische Mathematik 1,
+  269–271.
+- Delling, D., Pajor, T. & Werneck, R.F. (2015). *Round-based public transit routing.*
+  Transportation Science 49(3), 591–604. — RAPTOR; see [[Public transport routing]].
+
+## Object Vision and PBL publications
+
+- [Network model documentation (PBL)](https://www.geodms.nl/networkmodel_pbl/)
+- PBL (2024). *Beter bereikbaar?*
+- PBL (2022). *Toegang voor iedereen?*
+- [objectvision.nl — Accessibility](https://www.objectvision.nl/what-we-do/accessibility/)
+
+## Software
+
+- [GeoDMS wiki](https://github.com/ObjectVision/GeoDMS/wiki) —
+  [network functions](https://github.com/ObjectVision/GeoDMS/wiki/Network-functions),
+  [impedance functions](https://github.com/ObjectVision/GeoDMS/wiki/Impedance-general-%28formerly-known-as-Dijkstra%29)
+- [Land Use Modelling wiki](https://github.com/ObjectVision/LandUseModelling/wiki)

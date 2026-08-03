@@ -1,4 +1,18 @@
-The following text is based on and citated from [De Vries, Nijkamp & Rietveld (2000)](https://econpapers.repec.org/scripts/redir.pf?u=https%3A%2F%2Fpapers.tinbergen.nl%2F00062.pdf;h=repec:tin:wpaper:20000062).
+# Spatial Interaction Models
+
+Spatial interaction models describe *flows* between locations — commuters, shoppers, migrants,
+goods — as a function of the sizes of origin and destination and the impedance between them. They
+are the theoretical foundation of the potential (gravity) accessibility measures in
+[[Accessibility indicators]], and the framework in which
+[[decay parameters|Distance decay functions]] are estimated from observed flow data.
+
+This page treats the general theory. For the practical use of these ideas in accessibility
+indicators, start at [[Accessibility indicators]].
+
+> **Note:** the text below is based on and cited from
+> [De Vries, Nijkamp & Rietveld (2000)](https://papers.tinbergen.nl/00062.pdf),
+> *Alonso's theory of movements: developments in spatial interaction modeling*, Tinbergen Institute
+> Discussion Paper 2000-062/3.
 
 #### Introduction
 Spatial Interaction Models are powerful tools and have been a source of intensive research in the past decades. Various spatial phenomena such as migration, passenger transport, international trade, shopping behavior and hospital admissions can all be described by models of this class. A very general and flexible Spatial Interaction Model was proposed by Alonso (1973, 1978). Alonso’s model contains equations for flows between regions, total outflow from a region, and total inflow to a region. The three components are connected by balancing factors. Alonso (1978) calls his model system a ‘A Theory of Movements’. It is also denoted as a ‘systemic model’, ‘Alonso’s General Theory of Movement’, ‘Three Component Model’ or ‘Extended Gravity Model’. There is not a standard name for the model. The term ‘Alonso-model’ is not suited for this model, as this mostly refers to Alonso’s (1964) model of urban land use. We will use here the term General Theory of Movement (GTM). This General Theory of Movement assumes a somewhat isolated position in the literature, and has not often been applied. This may be caused by lack of a clear interpretation, and by the difficulty to estimate the model econometrically. In this paper we will survey the GTM. We give a consistent formulation of Spatial Interaction Models and Alonso’s GTM, analyze the statistical properties of the GTM, and discuss its interpretation and estimation problems. In this way we hope to unveil the potential of this model.

@@ -1,79 +1,74 @@
 [[images/Accessibility_w400.png]]
 
-[[Accessibility]] in spatial applications is the quality of how easy it is to reach (a) destination location(s). 
+# Accessibility Modelling
 
-It is an important driving factor in [Land Use Modelling](https://github.com/ObjectVision/LandUseModelling/wiki) and also relevant for many other applications.
+**Accessibility** is the ease with which relevant destinations can be reached from a given
+location. It is a driving factor in
+[Land Use Modelling](https://github.com/ObjectVision/LandUseModelling/wiki), a policy indicator
+in its own right, and an input to a wide range of social, economic and environmental analyses.
 
-# structure of this wiki
+This wiki is a **method reference**: it describes how accessibility is modelled — the concepts,
+the modelling choices, the indicators and the pitfalls — independently of any single project.
 
-- How to find the shortest path between an origin and destination
-- Network optimisation algorithms
-- What if you want to look at more than one origin and or destination
-- How can we use these matrices to say something about accessibility (diving into Spatial Interaction Models)
-- Overview of useful Accessibility indicators
-- Applications
+## What you will find here, and what you will not
 
-## Finding the shortest path using the Dijkstra Algorithm
+| Question | Where to look |
+|---|---|
+| Which accessibility indicator fits my research question, and what do I need to compute it? | **This wiki** |
+| Which projects has Object Vision done on accessibility? | [objectvision.nl — Accessibility](https://www.objectvision.nl/what-we-do/accessibility/) |
+| How exactly was the Dutch national network model built, with which data? | [Network model documentation (PBL)](https://www.geodms.nl/networkmodel_pbl/) |
+| Which GeoDMS operator or function do I use, and what is its syntax? | [GeoDMS wiki](https://github.com/ObjectVision/GeoDMS/wiki) |
 
-The shortest path that has to be found does not necessarily need to be about minimising distance, but it could also be travel time, travel cost, or any metric you could think of. A more general way to think about this is to minimise the [impedance](https://github.com/ObjectVision/GeoDMS/wiki/Impedance) of a segment (e.g., a piece of road) in the network. The procedure for finding the shortest path is a large part of [graph theory](https://en.wikipedia.org/wiki/Graph_theory). 
+Examples in this wiki use the [GeoDMS](https://www.geodms.nl) where a concrete implementation
+helps, but the methods themselves are software-independent.
 
-The [dijkstra algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm) determines the minimum impedance of the routes through a
-[network/graph](https://en.wikipedia.org/wiki/Graph_(abstract_data_type)) of [nodes](https://en.wikipedia.org/wiki/Vertex_(graph_theory)) and
-[links](https://en.wikipedia.org/wiki/Glossary_of_graph_theory_terms#edge) with given link-impedance for each combination of given origins and
-destinations.
+## Contents
 
-[[images/Dijkstra_Animation.gif]]
+### 1. Concepts
 
+- [[Accessibility]] — what accessibility is, its four components and four measurement perspectives
+- [[Travel impedance]] — cost, time and distance as the input to every accessibility measure
+- [[Euclidean versus network distance]] — why "as the crow flies" is rarely good enough
 
----- explain in more detail how it works
+### 2. Networks
 
+- [[Network data sources]] — choosing between OSM, NWB, GTFS and other sources
+  - [[OSM]] · [[NWB]] · [[GTFS]]
+- [[Building a routable network]] — from geometry to a connected, directed graph
+- [[Network optimisation algorithm]] — reducing a network without changing its routing behaviour
+- [[Travel speeds per mode]] — car, bicycle, pedestrian and public transport
 
-## Network optimisation algorithm
+### 3. Origins and destinations
 
-- make sure links are not doubled (i.e. with a return trip), and if necessary reverse the start and end nodes.
-- transform link set from arcs to segments (i.e. links with only two nodes).
-- remove dead ends in the network (if a node has only one link)
-- remove nodes from a junction-free section, and aggregate relevant data field (original link length and impedance)
-- repeat removing dead-end and junction-free sections until no more nodes are removed.
+- [[Zoning and spatial units]] — points, zones, grids, and the errors each introduces
+- [[Connecting origins and destinations to the network]] — connectors, snapping and access time
 
-[[See here for a detailed description of the algorithm|Network optimisation algorithm]]
+### 4. Computation
 
+- [[Shortest path and the Dijkstra algorithm]] — the routing core
+- [[Origin Destination matrix (trip table)]] — many origins to many destinations
+- [[Isochrones and catchment areas]] — reachable areas and service areas
+- [[Public transport routing]] — timetables as time-expanded graphs
 
-## Creating Origin-Destination matrices
+### 5. Indicators
 
-Finding the path with the lowest impedance from A to B is relatively easy with Dijkstra's algorithm. However, for many applications, it is very useful to calculate this for a large set of origins and/or destinations.
+- [[Accessibility indicators]] — **the indicator families side by side, and when to use which**
+- [[Distance decay functions]] — translating impedance into travel potential
+- [[Spatial Interaction Models]] — the theory behind gravity and doubly-constrained models
+- [[Network centrality]] — centrality from random walker distributions
 
+### 6. Applications
 
-## Spatial interaction models
-The following text is based on and citated from [De Vries, Nijkamp & Rietveld (2000)](https://econpapers.repec.org/scripts/redir.pf?u=https%3A%2F%2Fpapers.tinbergen.nl%2F00062.pdf;h=repec:tin:wpaper:20000062).
+- [[Applications]] — projects and published indicators
+- [[PC4 travel time matrix for Nederland van Boven]] (in Dutch) — downloadable dataset
 
-[[Spatial Interaction Models]]
+### Reference
 
-## Overview of useful accessibility indicators
-- travel time to reach x amount of people
-- how many people can be reached within x minutes of travel
-- average travel time to all populated cells within 120km Euclidean and within 4 hours
-- potential accessibility to destination population with a distance decay function
+- [[Glossary]]
+- [[References]]
 
+## Status of this wiki
 
-## Applications
-- EU networks
-- Public transport modelling
-
-
-An important distinction needs to be made between:
-- impedances in a [Euclidean space ](https://en.wikipedia.org/wiki/Euclidean_space) (as the crow flies)
-- impedances over a [network](https://en.wikipedia.org/wiki/Graph_theory)  
-
-With the GeoDMS both types of impedances can be calculated, but usually, networks are used to calculate more realistic impedances. The GeoDMS contains [network functions](https://github.com/ObjectVision/GeoDMS/wiki/Network-functions) to build a network topology and use it in [impedance functions](https://github.com/ObjectVision/GeoDMS/wiki/Impedance-general-%28formerly-known-as-Dijkstra%29) to calculate impedances per origin point or in an [origin/destination matrix (trip table)](wikibooks:Fundamentals_of_Transportation/Destination_Choice "wikilink").
-
-Much attention has been given to making network calculations fast and efficient. This allows users to calculate impedances in large networks in a limited time.
-
-# applications
-
-- [[Accessibility]] measures are calculated and used as driving factors for Land Use Modelling
-- [[Origin Destination matrix (trip table)]] for many applications
-- In our projects in the [social domain](https://woonzorgwijzer.nl), distances from houses to services are calculated. These distances are important suitability factors for housing for persons with mobility issues.
-
-# downloads
-- [[PC4 travel time matrix for Nederland van Boven]] (in Dutch)
+Pages marked *(outline)* state their intended scope but have not been written out yet.
+Contributions and corrections are welcome — this wiki is maintained by
+[Object Vision BV](https://www.objectvision.nl).
