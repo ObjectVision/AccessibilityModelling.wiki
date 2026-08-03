@@ -68,9 +68,3 @@ but the methods themselves are software independent.
 
 - [[Glossary]]
 - [[References]]
-
-## Status of this wiki
-
-Pages marked *(outline)* state their intended scope but have not been written out yet.
-Contributions and corrections are welcome. This wiki is maintained by
-[Object Vision BV](https://www.objectvision.nl).
