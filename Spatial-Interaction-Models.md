@@ -15,8 +15,9 @@ inversely proportional to a power of the distance between them:
 
 $$T_{ij} = k \cdot \frac{O_i \cdot D_j}{d_{ij}^{\,b}}$$
 
-Hansen (1959) turned the same expression into an accessibility measure by dropping the origin mass
-and summing over destinations, which is the potential measure still in use today.
+[Hansen (1959)](https://doi.org/10.1080/01944365908978307) turned the same expression into an
+accessibility measure by dropping the origin mass and summing over destinations, which is the
+potential measure still in use today.
 
 The analogy is suggestive rather than explanatory. It says nothing about why people behave this way,
 and nothing guarantees that the predicted flows add up to the totals that are actually observed
@@ -24,10 +25,11 @@ leaving each origin and arriving at each destination.
 
 ## Wilson's family
 
-Wilson (1967, 1970, 1974) put the model on a firmer footing by deriving it from entropy
-maximisation: of all flow patterns consistent with what is known about the system, the model picks
-the most probable one. The known quantities are imposed as constraints, and which constraints are
-imposed defines four distinct models.
+Wilson ([1967](https://doi.org/10.1016/0041-1647%2867%2990035-4),
+[1971](https://doi.org/10.1068/a030001)) put the model on a firmer footing by deriving it from
+entropy maximisation: of all flow patterns consistent with what is known about the system, the model
+picks the most probable one. The known quantities are imposed as constraints, and which constraints
+are imposed defines four distinct models.
 
 | Model | Constrained to reproduce | Balancing factors |
 |---|---|---|
@@ -61,13 +63,14 @@ distribution model rather than a forecasting one.
 ## Alonso's General Theory of Movement
 
 Wilson's models take the marginal totals as given. A new road cannot change how many people leave a
-zone, only where they go. Alonso (1973, 1978) proposed a more general system, in which flows,
-outflows and inflows are modelled together and connected through the balancing factors, so that a
-change in impedance on a single link can propagate to every flow and every total in the system. The
-model is known under several names, including the Three Component Model and the Extended Gravity
-Model; Object Vision follows the review literature in calling it the General Theory of Movement.
-Essentially the same model was developed independently by Bikker (1987) for international trade and
-hospital admissions.
+zone, only where they go. Alonso ([1973](References#spatial-interaction),
+[1978](References#spatial-interaction)) proposed a more general system, in which flows, outflows and
+inflows are modelled together and connected through the balancing factors, so that a change in
+impedance on a single link can propagate to every flow and every total in the system. The model is
+known under several names, including the Three Component Model and the Extended Gravity Model;
+Object Vision follows the review literature in calling it the General Theory of Movement.
+Essentially the same model was developed independently for international trade and hospital
+admissions by [Bikker (1987)](https://doi.org/10.1111/j.1467-6435.1987.tb00683.x).
 
 Wilson's four models are special cases of the GTM, obtained by fixing particular elasticities to
 zero or one. The reverse does not hold, which is where the extra generality comes from.
@@ -137,6 +140,11 @@ shows how to recover $t_{ij}$ and $M_{ij}$ per od-pair from the returned results
 This summary follows the review by
 [De Vries, Nijkamp & Rietveld (2000)](https://papers.tinbergen.nl/00062.pdf), which sets out the GTM
 in a notation consistent with the Wilson tradition and analyses its statistical properties and
-estimation problems. The primary sources are Alonso (1973, 1978), Wilson (1967, 1970, 1974),
-Hansen (1959) and Bikker (1987), with further discussion in Hua (1980, 1999), Ledent (1980, 1981),
-Anselin (1982) and Fotheringham & O'Kelly (1989). See [[References]].
+estimation problems. The primary sources are
+Alonso ([1973](References#spatial-interaction), [1978](References#spatial-interaction)),
+Wilson ([1967](https://doi.org/10.1016/0041-1647%2867%2990035-4),
+[1971](https://doi.org/10.1068/a030001)),
+[Hansen (1959)](https://doi.org/10.1080/01944365908978307) and
+[Bikker (1987)](https://doi.org/10.1111/j.1467-6435.1987.tb00683.x). The GTM was debated at length
+after 1978 by Hua, Ledent, Anselin, Wilson and others; De Vries et al. survey that discussion and are
+the place to pick up those references. See [[References]] for the full list.

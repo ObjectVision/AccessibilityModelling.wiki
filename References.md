@@ -41,10 +41,13 @@
   Environment and Planning A 3(1), 1-32.
   [doi:10.1068/a030001](https://doi.org/10.1068/a030001)
   The four constrained models.
+- Alonso, W. (1973). *National interregional demographic accounts: a prototype.* Monograph 17,
+  Institute of Urban and Regional Development, University of California, Berkeley. The first
+  presentation of the model, as part of a demographic model for the United States. No DOI.
 - Alonso, W. (1978). *A theory of movements.* In: Hansen, N.M. (ed.), *Human Settlement Systems:
   International Perspectives on Structure, Change and Public Policy*, Ballinger, Cambridge MA,
-  197-211. The General Theory of Movement. No DOI; the model is set out in full in De Vries et al.
-  below.
+  197-211. The General Theory of Movement as a general framework. No DOI; the model is set out in
+  full in De Vries et al. below.
 - Bikker, J.A. (1987). *An international trade flow model with substitution: an extension of the
   gravity model.* Kyklos 40(3), 315-337.
   [doi:10.1111/j.1467-6435.1987.tb00683.x](https://doi.org/10.1111/j.1467-6435.1987.tb00683.x)

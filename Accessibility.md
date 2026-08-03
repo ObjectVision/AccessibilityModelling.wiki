@@ -8,9 +8,9 @@ same country.
 
 ## Four components
 
-Geurs & van Wee (2004) decompose accessibility into four components. Any indicator is, implicitly
-or explicitly, a statement about all four. An indicator that ignores one of them is making an
-assumption about it rather than avoiding it.
+[Geurs & van Wee (2004)](https://doi.org/10.1016/j.jtrangeo.2003.10.005) decompose accessibility
+into four components. Any indicator is, implicitly or explicitly, a statement about all four. An
+indicator that ignores one of them is making an assumption about it rather than avoiding it.
 
 | Component | Question | Typical model input |
 |---|---|---|
@@ -35,7 +35,7 @@ realism and data demand.
    within a threshold, potential accessibility. The most widely used family, and the main subject of
    this wiki.
 3. Person based, what an individual can reach given their time budget and fixed commitments,
-   following Hägerstrand's space time geography.
+   following [Hägerstrand's](https://doi.org/10.1111/j.1435-5597.1970.tb01464.x) space time geography.
 4. Utility based, the economic benefit a person derives from the available set of destinations,
    typically the logsum of a discrete choice model.
 
@@ -79,7 +79,9 @@ enough to recompute, a practical constraint that often decides which indicator i
 
 - Geurs, K.T. & van Wee, B. (2004). *Accessibility evaluation of land-use and transport strategies:
   review and research directions.* Journal of Transport Geography 12(2), 127-140.
-- [Geurs, K.T. & Ritsema van Eck, J.R. (2001). *Accessibility measures: review and applications.*
-  RIVM/PBL](https://www.rivm.nl/bibliotheek/rapporten/408505006.pdf)
+  [doi:10.1016/j.jtrangeo.2003.10.005](https://doi.org/10.1016/j.jtrangeo.2003.10.005)
+- Geurs, K.T. & Ritsema van Eck, J.R. (2001). *Accessibility measures: review and applications.*
+  RIVM report 408505 006.
+  [PDF](https://www.rivm.nl/bibliotheek/rapporten/408505006.pdf)
 
 See [[References]] for the full list.

@@ -9,8 +9,10 @@ dimensions at once: departure time, transfers, and fares across operators.
 
 - Time expanded graphs: representing a timetable as a graph whose nodes are combinations of time,
   stop and route, which turns a timetable problem back into a shortest path problem. Object Vision
-  arrived at this representation independently of, and before, the published RAPTOR algorithm.
-- Alternatives: time dependent graphs, RAPTOR and Connection Scan, and what each buys and costs
+  arrived at this representation independently of, and before, the published RAPTOR algorithm
+  ([Delling, Pajor & Werneck, 2015](https://doi.org/10.1287/trsc.2014.0534)).
+- Alternatives: time dependent graphs, [RAPTOR](https://doi.org/10.1287/trsc.2014.0534) and
+  Connection Scan, and what each buys and costs
 - Waiting, transfer and access time: the components of a public transport journey and their
   differing weights in generalised cost, see [[Travel impedance]]
 - Departure time windows: why a single departure time is not an answer, and how to aggregate over a

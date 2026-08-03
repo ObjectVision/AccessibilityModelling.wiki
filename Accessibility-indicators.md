@@ -85,7 +85,8 @@ measures divide each destination's attraction by the demand pressing on it:
 
 $$Acc_i = \sum\limits_{j} \frac{A_j \cdot f(d_{ij})}{D_j}, \qquad D_j = \sum\limits_{k} P_k \cdot f(d_{kj})$$
 
-- Shen (1998) and the two step floating catchment area method (2SFCA, Luo & Wang, 2003) are the
+- [Shen (1998)](https://doi.org/10.1068/b250345) and the two step floating catchment area method
+  ([2SFCA, Luo & Wang, 2003](https://doi.org/10.1068/b29120)) are the
   standard formulations. 2SFCA with a step function is the special case where $f$ is a cut off.
 - Reads as: effective supply per capita, such as GP places per 1,000 residents adjusted for travel.
 - Strengths: the right family whenever capacity is genuinely limited, as in healthcare, childcare,
@@ -100,9 +101,9 @@ allocation procedure built on travel time matrices.
 
 ## 5. Person based measures
 
-Derived from Hägerstrand's space time geography: given an individual's fixed commitments, such as
-being at work from 09:00 to 17:00, and their available modes, which destinations fall inside their
-space time prism?
+Derived from [Hägerstrand's](https://doi.org/10.1111/j.1435-5597.1970.tb01464.x) space time
+geography: given an individual's fixed commitments, such as being at work from 09:00 to 17:00, and
+their available modes, which destinations fall inside their space time prism?
 
 - Strengths: the only family that properly handles the temporal and individual components of
   [[accessibility|Accessibility]], including opening hours, time budgets and car availability.
