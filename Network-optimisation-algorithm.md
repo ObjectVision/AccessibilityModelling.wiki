@@ -4,8 +4,8 @@ Routing cost grows with the number of nodes in the network, but most nodes in a 
 no routing information: they are shape points along a road, or they sit in dead ends that no route
 can pass through. Removing them, while preserving the aggregated length and
 [[impedance|Travel impedance]] of what was removed, leaves routing results unchanged and makes
-[[Dijkstra|Shortest path and the Dijkstra algorithm]] substantially faster. On national road
-networks the node count typically falls by an order of magnitude.
+[[Dijkstra|Shortest path and the Dijkstra algorithm]] substantially faster. On national road networks
+the node count typically falls by an order of magnitude.
 
 The procedure in summary:
 
@@ -18,7 +18,7 @@ The procedure in summary:
 - repeat removing dead-end and junction-free sections until no more nodes are removed
 
 Nodes that carry an [[OD connector|Connecting origins and destinations to the network]] are
-excluded from deletion — removing them would move the origin or destination.
+excluded from deletion, because removing them would move the origin or destination.
 
 # Glossary
 - OD-connection-road =  the link from/to an origin/destination point. Result of a connect-operator.

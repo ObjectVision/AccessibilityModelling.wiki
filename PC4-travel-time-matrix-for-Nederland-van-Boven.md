@@ -1,6 +1,6 @@
 Initieel hebben we voor het [VPRO multimedia project: Nederland van Boven](https://www.vpro.nl/programmas/nederland-van-boven.html#/mobility/0:63/0:255:0/0:255:0/@8/52.198/6.168?mode=auto&zip=1082), een PC4 [[herkomst-bestemmingsmatrix|Origin Destination matrix (trip table)]] berekend voor wegverkeer.
 
-PC4 staat voor postcode 4, de eerste 4 cijfers van een postcode, waarvan er in Nederland ruim 4.000 unieke van zijn. De PC4 herkomst-bestemmingsmatrix  bevatten reistijden over de weg in minuten van ieder PC4 gebied naar ieder PC4 gebied (ruim16 miljoen reistijden). De matrix is gebruikt in de website van het VPRO project Nederland van Boven (2011) en in een [deze analyse op nu.nl](https://www.nu.nl/binnenland/2684618/bereikbaarheid-in-nederland.html?redirect=1).
+PC4 staat voor postcode 4, de eerste 4 cijfers van een postcode, waarvan er in Nederland ruim 4.000 unieke van zijn. De PC4 herkomst-bestemmingsmatrix  bevatten reistijden over de weg in minuten van ieder PC4 gebied naar ieder PC4 gebied (ruim16 miljoen reistijden). De matrix is gebruikt in de website van het VPRO project Nederland van Boven (2011) en in een landelijke bereikbaarheidsanalyse op nu.nl.
 
 Zie de sectie download voor de beschikbaarstelling.
 
@@ -52,7 +52,7 @@ De grijze driehoekjes geven de locaties van de geometrische zwaartepunten aan, d
 
 ## berekenen van reistijden
 
-Met de [dijkstra functies](https://github.com/ObjectVision/GeoDMS/wiki/Dijkstra-general) van de GeoDMS zijn de reistijden berekend.
+Met de [dijkstra functies](https://www.geodms.nl/docs/impedance-general.html) van de GeoDMS zijn de reistijden berekend.
 
 ## downloads
 

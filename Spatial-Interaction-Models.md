@@ -1,7 +1,7 @@
 # Spatial Interaction Models
 
-Spatial interaction models describe *flows* between locations — commuters, shoppers, migrants,
-goods — as a function of the sizes of origin and destination and the impedance between them. They
+Spatial interaction models describe flows between locations, such as commuters, shoppers, migrants
+and goods, as a function of the sizes of origin and destination and the impedance between them. They
 are the theoretical foundation of the potential (gravity) accessibility measures in
 [[Accessibility indicators]], and the framework in which
 [[decay parameters|Distance decay functions]] are estimated from observed flow data.

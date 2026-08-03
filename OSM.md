@@ -11,7 +11,7 @@ aerial imagery and by contributors surveying on the ground with GPS devices.
 ## Content
 
 The primary entity in OSM is the road or path segment. Per segment, attributes are recorded such as
-road type (`highway=*`), name, and whether it is one-way. These segments are suitable for network
+road type (`highway=*`), name, and whether it is one way. These segments are suitable for network
 analysis. Alongside road segments, OSM also distinguishes railways, natural features and buildings.
 
 ## Availability
@@ -24,13 +24,13 @@ analysis. Alongside road segments, OSM also distinguishes railways, natural feat
 ## Strengths and limitations
 
 OSM is the default choice for accessibility modelling because it is global, free, and the only
-widely available source that also covers cycling and walking networks. Two caveats apply:
+widely available source that also covers cycling and walking networks. Two caveats apply.
 
-- **Completeness varies geographically.** Urban Western Europe is close to exhaustive; rural areas
+- Completeness varies geographically. Urban Western Europe is close to exhaustive, while rural areas
   in some countries are not. Verify against a reference for the study area rather than assuming.
-- **Tagging is a convention, not a schema.** Speed limits, access restrictions and surface types
-  are inconsistently filled and occasionally implausible. Implausible values need correcting before
-  they become travel times — see [[Travel speeds per mode]].
+- Tagging is a convention, not a schema. Speed limits, access restrictions and surface types are
+  inconsistently filled and occasionally implausible. Implausible values need correcting before they
+  become travel times, see [[Travel speeds per mode]].
 
 ## Use
 
@@ -40,6 +40,10 @@ An average travel speed per road type has been determined in collaboration with 
 [Department of Spatial Economics at the VU Amsterdam](https://sbe.vu.nl/nl/index.aspx). Combined
 with the length of the road segments, this yields travel distances and travel times from, for
 example, dwellings to various types of facilities.
+
+OSM is also the sole network source for the
+[worldwide network model](https://github.com/ObjectVision/NetworkModel_World/wiki), which builds a
+routable car network per continent for the entire planet.
 
 ## Examples
 
@@ -52,5 +56,5 @@ example, dwellings to various types of facilities.
 
 ## Alternatives
 
-- [[NWB]] — for car networks in the Netherlands
-- [[Network data sources]] — full comparison
+- [[NWB]], for car networks in the Netherlands
+- [[Network data sources]], full comparison
