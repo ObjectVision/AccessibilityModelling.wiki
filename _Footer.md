@@ -1,1 +1,1 @@
-_Accessibility modelling documentation_<div align="right">&copy; Object Vision BV</div>
+_Accessibility modelling documentation_<div align="right">&copy; Object Vision BV. Documentation under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), source code under [GNU GPL v3](https://github.com/ObjectVision/AccessibilityModelling/blob/main/LICENSE).</div>
